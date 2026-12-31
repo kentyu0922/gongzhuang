@@ -1302,9 +1302,8 @@ class Studio3DApp {
       const id = ids[i++];
       this.prebuildPlan(id).catch(() => {}).finally(() => setTimeout(step, 30));
     };
-    const start = () => setTimeout(step, 80);
-    if (typeof requestIdleCallback === "function") requestIdleCallback(start, { timeout: 600 });
-    else start();
+    // Let the current plan finish its first full frames before building the others.
+    setTimeout(step, 1800);
   }
 
   async switchPlan(planId) {
