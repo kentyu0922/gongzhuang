@@ -60,6 +60,9 @@ const MODEL_MANIFEST = {
   cabinet: { url: "assets/models/cabinet.glb", targetH: 0.92 },
   plant: { url: "assets/models/plant.glb", targetH: 1.55 },
   pendant_lamp: { url: "assets/models/pendant_lamp.glb", targetH: 0.62 },
+  meeting_table: { url: "assets/models/meeting_table.glb", targetH: 0.75, size: [2.8, 0.75, 1.0] },
+  display_shelf: { url: "assets/models/display_shelf.glb", targetH: 1.56 },
+  rug: { url: "assets/models/rug.glb", targetH: 0.014 },
 };
 
 const $ = (id) => document.getElementById(id);
@@ -311,8 +314,11 @@ class Studio3DApp {
           const scaleFactor = size.y > 0.001 ? cfg.targetH / size.y : 1;
 
           const wrapper = new THREE.Group();
-          root.scale.setScalar(scaleFactor);
-          root.position.set(-center.x * scaleFactor, -box.min.y * scaleFactor, -center.z * scaleFactor);
+          const sx = cfg.size ? cfg.size[0] / size.x : scaleFactor;
+          const sy = cfg.size ? cfg.size[1] / size.y : scaleFactor;
+          const sz = cfg.size ? cfg.size[2] / size.z : scaleFactor;
+          root.scale.set(sx, sy, sz);
+          root.position.set(-center.x * sx, -box.min.y * sy, -center.z * sz);
           root.traverse((obj) => {
             if (obj.isMesh) {
               obj.castShadow = true;
@@ -1090,6 +1096,14 @@ class Studio3DApp {
 
   populateZoneWithCC0(parent, role, cx, cz, zw, zd, floorY, floorH, rugMat) {
     const addRug = (x, z, rw, rd) => {
+      const rugModel = this.cloneModel("rug");
+      if (rugModel) {
+        rugModel.scale.set(rw / 4, 1, rd / 2.6);
+        rugModel.position.set(x, floorY, z);
+        rugModel.traverse((o) => { if (o.isMesh) o.castShadow = false; });
+        parent.add(rugModel);
+        return;
+      }
       const rug = new THREE.Mesh(new THREE.BoxGeometry(rw, 0.014, rd), rugMat);
       rug.position.set(x, floorY + 0.007, z);
       rug.receiveShadow = true;
@@ -1105,6 +1119,7 @@ class Studio3DApp {
       this.placeModel(parent, "lounge_chair", cx - zw * 0.24, floorY + 0.015, cz + zd * 0.18, Math.PI * 0.4, 1.0, 1.1);
       this.placeModel(parent, "plant", cx + zw * 0.34, floorY, cz - zd * 0.36, 0.4, 0.72, 0.9);
       this.placeModel(parent, "plant", cx - zw * 0.40, floorY, cz - zd * 0.34, 1.8, 0.68, 0.85);
+      this.placeModel(parent, "display_shelf", cx + zw * 0.17, floorY, cz - zd * 0.44, Math.PI / 2, 1.0, 1.2);
     } else if (role === "office") {
       // Dense realistic workstation islands with clear walkways + side storage cabinet & plants
       const cols = Math.max(1, Math.min(3, Math.floor((zw - 1.2) / 3.2)));
@@ -1120,7 +1135,7 @@ class Studio3DApp {
       this.placeModel(parent, "plant", cx + zw * 0.40, floorY, cz - zd * 0.36, 0.8, 0.72, 0.9);
     } else if (role === "meeting") {
       addRug(cx, cz, Math.min(4.8, zw * 0.72), Math.min(3.0, zd * 0.62));
-      this.placeModel(parent, "wood_table", cx, floorY + 0.015, cz, 0, Math.min(1.45, zw * 0.22), 2.8);
+      this.placeModel(parent, this.modelPrototypes.has("meeting_table") ? "meeting_table" : "wood_table", cx, floorY + 0.015, cz, 0, this.modelPrototypes.has("meeting_table") ? 1 : Math.min(1.45, zw * 0.22), 2.8);
       for (const sx of [-1.1, 0, 1.1]) {
         this.placeModel(parent, "dining_chair", cx + sx, floorY + 0.015, cz - 0.82, 0, 1.0, 0.75);
         this.placeModel(parent, "dining_chair", cx + sx, floorY + 0.015, cz + 0.82, Math.PI, 1.0, 0.75);
@@ -1133,7 +1148,11 @@ class Studio3DApp {
         const px = cx - ((count - 1) * 2.15) / 2 + i * 2.15;
         this.buildDisplayShowcase(parent, px, floorY, cz - zd * 0.06);
       }
-      this.placeModel(parent, "cabinet", cx - zw * 0.26, floorY, cz - zd * 0.36, 0, 1.05, 1.5);
+      if (this.modelPrototypes.has("display_shelf")) {
+        this.placeModel(parent, "display_shelf", cx - zw * 0.26, floorY, cz - zd * 0.43, Math.PI / 2, 1.0, 1.2);
+      } else {
+        this.placeModel(parent, "cabinet", cx - zw * 0.26, floorY, cz - zd * 0.36, 0, 1.05, 1.5);
+      }
       this.placeModel(parent, "cabinet", cx + zw * 0.22, floorY, cz - zd * 0.36, 0, 1.05, 1.5);
       this.placeModel(parent, "lounge_chair", cx, floorY, cz + zd * 0.30, Math.PI, 1.0, 1.0);
       this.placeModel(parent, "plant", cx + zw * 0.38, floorY, cz - zd * 0.36, 1.2, 0.68, 0.85);

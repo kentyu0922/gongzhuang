@@ -10,7 +10,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/sofa_03",
       "file": "assets/models/sofa.glb",
-      "bytes": 114336
+      "bytes": 114336,
+      "source": "Poly Haven"
     },
     {
       "key": "lounge_chair",
@@ -20,7 +21,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/mid_century_lounge_chair",
       "file": "assets/models/lounge_chair.glb",
-      "bytes": 100320
+      "bytes": 100320,
+      "source": "Poly Haven"
     },
     {
       "key": "dining_chair",
@@ -30,7 +32,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/dining_chair_02",
       "file": "assets/models/dining_chair.glb",
-      "bytes": 120788
+      "bytes": 120788,
+      "source": "Poly Haven"
     },
     {
       "key": "wood_table",
@@ -40,7 +43,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/WoodenTable_02",
       "file": "assets/models/wood_table.glb",
-      "bytes": 87872
+      "bytes": 87872,
+      "source": "Poly Haven"
     },
     {
       "key": "coffee_table",
@@ -50,7 +54,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/CoffeeTable_01",
       "file": "assets/models/coffee_table.glb",
-      "bytes": 230936
+      "bytes": 230936,
+      "source": "Poly Haven"
     },
     {
       "key": "cabinet",
@@ -60,7 +65,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/modern_wooden_cabinet",
       "file": "assets/models/cabinet.glb",
-      "bytes": 134484
+      "bytes": 134484,
+      "source": "Poly Haven"
     },
     {
       "key": "plant",
@@ -70,7 +76,8 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/potted_plant_04",
       "file": "assets/models/plant.glb",
-      "bytes": 154160
+      "bytes": 154160,
+      "source": "Poly Haven"
     },
     {
       "key": "pendant_lamp",
@@ -80,7 +87,42 @@
       "license": "CC0 1.0",
       "url": "https://polyhaven.com/a/hanging_industrial_lamp",
       "file": "assets/models/pendant_lamp.glb",
-      "bytes": 167056
+      "bytes": 167056,
+      "source": "Poly Haven"
+    },
+    {
+      "key": "meeting_table",
+      "id": "wooden_table_02",
+      "name": "Wooden Table 02",
+      "authors": "Serhii Khromov",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/wooden_table_02",
+      "file": "assets/models/meeting_table.glb",
+      "bytes": 62224,
+      "source": "Poly Haven"
+    },
+    {
+      "key": "display_shelf",
+      "id": "wooden_display_shelves_01",
+      "name": "Wooden Display Shelves 01",
+      "authors": "James Ray Cock",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/wooden_display_shelves_01",
+      "file": "assets/models/display_shelf.glb",
+      "bytes": 63524,
+      "source": "Poly Haven"
+    },
+    {
+      "key": "rug",
+      "id": "poly_wool_herringbone",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/poly_wool_herringbone",
+      "file": "assets/models/rug.glb",
+      "name": "Poly Wool Herringbone",
+      "authors": "colormass, Rico Cilliers",
+      "bytes": 140288,
+      "source": "Poly Haven",
+      "note": "地毯几何为本站生成，颜色、法线与粗糙度贴图来自该 Poly Haven CC0 纹理"
     }
   ],
   "hdri": {
@@ -90,8 +132,9 @@
     "license": "CC0 1.0",
     "url": "https://polyhaven.com/a/brown_photostudio_02",
     "file": "assets/hdri/interior_1k.hdr",
-    "bytes": 1648130
+    "bytes": 1648130,
+    "source": "Poly Haven"
   },
-  "totalModelBytes": 1109952,
-  "totalAssetBytes": 2758082
+  "totalModelBytes": 1375988,
+  "totalAssetBytes": 3024118
 }
