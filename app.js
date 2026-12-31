@@ -206,8 +206,10 @@
     $("cfgUnitPrice").textContent = `${fmtMoney(unit)} / ㎡`;
     $("cfgTotalPrice").textContent = fmtMoney(total);
     $("cfgPriceMeta").textContent = `${state.area} ㎡ · 预计工期 ${space.leadTime}`;
-    $("stickySpaceName").textContent = `${space.name} · ${style.name} · ${state.area}㎡`;
-    $("stickyTotalPrice").innerHTML = `${fmtMoney(total)} <small>示例价格</small>`;
+    if (!window.__GZ3D_ACTIVE_PRICE) {
+      $("stickySpaceName").textContent = `${space.name} · ${style.name} · ${state.area}㎡`;
+      $("stickyTotalPrice").innerHTML = `${fmtMoney(total)} <small>示例价格</small>`;
+    }
 
     // Summary chips
     $("cfgSummaryChips").innerHTML = state.prices.dimensions
@@ -269,6 +271,14 @@
 
     syncFormPlanPreview();
   }
+
+  window.__GZ_SYNC_STICKY = function (label, unit, total, meta) {
+    if ($("stickySpaceName")) $("stickySpaceName").textContent = label;
+    if ($("stickyTotalPrice")) $("stickyTotalPrice").innerHTML = `${fmtMoney(total)} <small>示例价格</small>`;
+    if ($("cfgUnitPrice") && meta?.from3d) $("cfgUnitPrice").textContent = `${fmtMoney(unit)} / ㎡`;
+    if ($("cfgTotalPrice") && meta?.from3d) $("cfgTotalPrice").textContent = fmtMoney(total);
+    if ($("cfgPriceMeta") && meta?.from3d && meta?.lead) $("cfgPriceMeta").textContent = `${meta.area} ㎡ · 预计工期 ${meta.lead}`;
+  };
 
   function updatePricingOnly() {
     const { space, style, unit, total } = calcPricing();

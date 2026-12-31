@@ -6,7 +6,7 @@
   <meta name="color-scheme" content="light dark">
   <title>筑境工装 · 商业空间装修全体系选配平台</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230071e3'/><text x='16' y='22' text-anchor='middle' fill='white' font-size='16' font-family='sans-serif'>筑</text></svg>">
-  <meta name="description" content="商业空间装修全体系：8大工装空间类型、实时选配与示例造价测算、128种写实材料样板库、6套可交互平面方案、在线顾问与量尺预约。">
+  <meta name="description" content="商业空间装修全体系：8大工装空间类型、实时选配与示例造价测算、128种写实材料样板库、5套可交互单层平面方案、在线顾问与量尺预约。">
   <link rel="preload" as="image" href="img/spaces/hero-main-mobile.webp" media="(max-width: 768px)" type="image/webp">
   <link rel="preload" as="image" href="img/spaces/hero-main.webp" media="(min-width: 769px)" type="image/webp">
   <script type="importmap">
@@ -49,36 +49,34 @@
   </header>
 
   <main>
-    <!-- 0. 核心：设计师 iPad 级实时 3D 商业空间演示舱 -->
+    <!-- 0. 核心：单层商业空间实时 3D 演示 -->
     <section class="studio-hero" id="studio3d" aria-label="实时 3D 商业空间演示">
       <div class="studio-host" id="studio3dHost">
         <div class="studio-topbar">
           <div class="studio-title-group">
-            <span class="studio-eyebrow">REALTIME 3D ARCHITECTURAL STUDIO · 效果示意</span>
-            <h1 class="studio-title">商业空间全体系 3D 实时演示</h1>
+            <span class="studio-eyebrow">REALTIME 3D STUDIO · 单层实景演示</span>
+            <h1 class="studio-title">商业空间 3D 实时换材与选配</h1>
           </div>
           <div class="studio-top-actions">
-            <button type="button" class="btn btn-primary btn-sm" id="btnOpenWizard">需求向导</button>
-            <button type="button" class="btn btn-outline btn-sm" id="btnAutoTour">自动讲解</button>
-            <button type="button" class="btn btn-outline btn-sm" id="btnOpenAB">方案 A/B 对比</button>
-            <button type="button" class="btn btn-outline btn-sm" id="btnOpenSummary">方案摘要 / 分享</button>
             <button type="button" class="btn btn-outline btn-sm" id="btnFullscreen">全屏演示</button>
+            <a href="#lead-form" class="btn btn-primary btn-sm" id="btnTopLead">预约量尺</a>
           </div>
         </div>
 
         <div class="studio-main-grid">
-          <!-- 3D 实时视口 -->
-          <div class="studio-viewport-card">
+          <!-- 3D 实时视口（不被任何浮层遮挡） -->
+          <div class="studio-viewport-card" id="studioViewportCard">
             <div class="studio-canvas-wrap" id="studioCanvasWrap">
-              <div class="studio-loading">正在初始化实时 3D 建筑引擎…</div>
+              <div class="studio-loading" id="studioLoadingOverlay">正在加载 3D 实景空间…</div>
             </div>
+            <div class="studio-fade-veil" id="studioFadeVeil" aria-hidden="true"></div>
 
-            <!-- 左上角标签：效果示意 + 实时帧率 -->
+            <!-- 左上角简洁提示 -->
             <div class="studio-hud-tl">
-              <span class="hud-pill">效果示意 · 点选空间材质可实时更换</span>
+              <span class="hud-pill" id="studioHudTip">效果示意 · 拖拽旋转 / 点选面板切换平面与材质</span>
             </div>
 
-            <!-- 右上角：日景/夜景快速切换 -->
+            <!-- 右上角：日景 / 夜景快速切换 -->
             <div class="studio-hud-tr">
               <div class="seg-group" role="group" aria-label="灯光模式">
                 <button type="button" class="seg-btn active" id="btnLightDay">☀ 日景</button>
@@ -88,195 +86,79 @@
 
             <!-- 第一人称漫游提示与虚拟触摸摇杆 -->
             <div class="walk-hint-bar" id="walkHintBar" hidden>
-              第一人称漫游已开启：电脑用 WASD 移动 + 拖拽环顾；手机/iPad 用左下角摇杆移动（已开启墙内碰撞限制）
+              漫游中：电脑 WASD 移动 + 拖拽环顾；手机/iPad 用左下角摇杆移动
             </div>
             <div class="walk-joystick-wrap" id="walkJoystickWrap" hidden aria-label="第一人称虚拟摇杆">
               <div class="walk-joystick-pad" id="walkJoystickPad">
                 <div class="walk-joystick-knob" id="walkJoystickKnob"></div>
               </div>
             </div>
-
-            <!-- 自动讲解字幕条 -->
-            <div class="tour-subtitle-bar" id="tourSubtitleBar" hidden>
-              <p id="tourSubtitleText"></p>
-              <div class="tour-subtitle-actions">
-                <button type="button" class="btn btn-outline btn-sm" id="btnTourPause">暂停</button>
-                <button type="button" class="btn btn-outline btn-sm" id="btnTourNext">下一机位</button>
-                <button type="button" class="btn btn-outline btn-sm" id="btnTourStop">结束</button>
-              </div>
-            </div>
-
-            <!-- Raycast 点击弹出的 3D 材质替换浮层 -->
-            <div class="studio-mat-picker" id="studioMatPicker" hidden role="dialog" aria-label="3D 材质替换面板">
-              <div class="picker-head">
-                <strong id="pickerSlotTitle">更换材料</strong>
-                <button type="button" class="picker-close" id="pickerClose" aria-label="关闭换材面板">×</button>
-              </div>
-              <input type="search" id="pickerSearch" class="picker-search" placeholder="搜索 128 种材料（如：雪白、鼠尾草绿、胡桃木、水磨石）" aria-label="搜索3D材料">
-              <div class="picker-grid" id="pickerGrid"></div>
-            </div>
           </div>
 
-          <!-- 右侧 iPad 触控友好控制台 -->
+          <!-- 右侧（桌面）/ 底部可上滑抽屉（手机）控制台 -->
           <aside class="studio-panel" id="studioPanel" aria-label="3D 演示控制台">
-            <button type="button" class="mobile-drawer-handle" id="mobileDrawerToggle" aria-expanded="false">
+            <button type="button" class="mobile-drawer-handle" id="mobileDrawerToggle" aria-expanded="false" aria-label="上滑或点击展开控制面板">
               <span class="drawer-pill-bar" aria-hidden="true"></span>
               <span class="drawer-handle-row">
-                <strong id="drawerToggleLabel">▲ 展开空间与材料控制</strong>
-                <span class="drawer-price" id="drawerPricePreview">示例价格</span>
+                <strong id="drawerToggleLabel">▲ 上滑展开平面与材质</strong>
+                <span class="drawer-price" id="drawerPricePreview">¥--</span>
               </span>
             </button>
-            <div class="studio-panel-body">
-            <!-- 1. 实时示例造价 -->
-            <div class="s3d-cost-card">
-              <div class="s3d-plan-name" id="s3dPlanName">1350㎡ 三层商业综合楼（1F–3F）</div>
-              <div class="s3d-cost-row">
-                <div>
-                  <small>示例估算单价</small>
-                  <strong id="s3dUnitPrice">¥--/㎡</strong>
+
+            <div class="studio-panel-body" id="studioPanelBody">
+              <!-- 1. 统一实时示例造价 -->
+              <div class="s3d-cost-card">
+                <div class="s3d-plan-name" id="s3dPlanName">280㎡ 总部迎宾前台大堂</div>
+                <div class="s3d-cost-row">
+                  <div>
+                    <small>示例估算单价</small>
+                    <strong id="s3dUnitPrice">¥--/㎡</strong>
+                  </div>
+                  <div class="s3d-cost-right">
+                    <small>预估总造价（示例价格）</small>
+                    <strong class="s3d-total-num" id="s3dTotalPrice">¥--</strong>
+                  </div>
                 </div>
-                <div class="s3d-cost-right">
-                  <small>预估总造价（示例价格）</small>
-                  <strong class="s3d-total-num" id="s3dTotalPrice">¥--</strong>
+                <div class="s3d-cost-foot">
+                  <span id="s3dLeadTime">35–50 天（示例工期）</span>
+                  <button type="button" class="btn btn-primary btn-sm" id="btnDirect3dLead">带此方案预约量尺</button>
                 </div>
               </div>
-              <div class="s3d-cost-foot">
-                <span id="s3dLeadTime">示例工期</span>
-                <button type="button" class="btn btn-primary btn-sm" id="btnDirect3dLead">带此 3D 方案预约量尺</button>
+
+              <!-- 2. 5 种单层平面类型（常驻一键切换） -->
+              <div class="s3d-group">
+                <div class="s3d-label">空间平面（5 种单层实景，一键切换）</div>
+                <div class="s3d-plan-pills" id="studioPlanPills" role="tablist" aria-label="选择空间平面"></div>
               </div>
-            </div>
 
-            <!-- 2. 平面方案切换（7套含3层综合楼） -->
-            <div class="s3d-group">
-              <label for="studioPlanSelect" class="s3d-label">选择平面方案（7 套均可进 3D）</label>
-              <select id="studioPlanSelect" class="s3d-select"></select>
-            </div>
-
-            <!-- 3. 多楼层与剖切/透视/爆炸 -->
-            <div class="s3d-group">
-              <div class="s3d-label">楼层与建筑剖切</div>
-              <div class="s3d-btn-row" id="floorBtnGroup">
-                <button type="button" class="s3d-chip active" data-floor-lvl="0">全部 1–3F</button>
-                <button type="button" class="s3d-chip" data-floor-lvl="1">1F 大堂商业</button>
-                <button type="button" class="s3d-chip" data-floor-lvl="2">2F 开放办公</button>
-                <button type="button" class="s3d-chip" data-floor-lvl="3">3F 会议茶水</button>
+              <!-- 3. 视角与第一人称漫游 -->
+              <div class="s3d-group">
+                <div class="s3d-label">视角与漫游</div>
+                <div class="s3d-btn-row" id="studioCamRow">
+                  <button type="button" class="s3d-chip active" data-cam-preset="entry">入口</button>
+                  <button type="button" class="s3d-chip" data-cam-preset="overview">全景</button>
+                  <button type="button" class="s3d-chip" data-cam-preset="core">核心区</button>
+                  <button type="button" class="s3d-chip s3d-chip-accent" id="btnWalkMode">🚶 漫游</button>
+                </div>
               </div>
-              <div class="s3d-btn-row" style="margin-top:6px;">
-                <button type="button" class="s3d-chip active" data-view-mode="full">完整外观</button>
-                <button type="button" class="s3d-chip" data-view-mode="cutaway">剖切上层</button>
-                <button type="button" class="s3d-chip" data-view-mode="xray">半透明上层</button>
-                <button type="button" class="s3d-chip" data-view-mode="explode">爆炸视图</button>
+
+              <!-- 4. 5 大材料分类常驻标签 + 面板内直选（绝不遮挡 3D 画面） -->
+              <div class="s3d-group s3d-mat-section">
+                <div class="s3d-label-row">
+                  <span class="s3d-label">材质实时替换</span>
+                  <span class="s3d-active-mat-name" id="s3dActiveMatName">--</span>
+                </div>
+                <div class="s3d-slot-tabs" id="studioSlotTabs" role="tablist" aria-label="材料分类"></div>
+                <div class="s3d-mat-search-row">
+                  <input type="search" id="s3dMatSearch" class="s3d-mat-search" placeholder="筛选当前部位材质（共 128 种）" aria-label="筛选材质">
+                </div>
+                <div class="s3d-swatch-grid" id="studioSwatchGrid" aria-live="polite"></div>
               </div>
-            </div>
-
-            <!-- 4. 预设机位与第一人称漫游 -->
-            <div class="s3d-group">
-              <div class="s3d-label">视角与第一人称漫游</div>
-              <div class="s3d-btn-row">
-                <button type="button" class="s3d-chip" data-cam-preset="bird">鸟瞰</button>
-                <button type="button" class="s3d-chip" data-cam-preset="iso">轴测剖面</button>
-                <button type="button" class="s3d-chip active" data-cam-preset="entry">入口视角</button>
-                <button type="button" class="s3d-chip" data-cam-preset="core">核心区</button>
-                <button type="button" class="s3d-chip" data-cam-preset="detail">材质特写</button>
-                <button type="button" class="s3d-chip s3d-chip-accent" id="btnWalkMode">🚶 第一人称漫游</button>
-              </div>
-            </div>
-
-            <!-- 5. 一键整套风格 + 5大部位换材 -->
-            <div class="s3d-group">
-              <div class="s3d-label">一键切换整套风格</div>
-              <div class="s3d-btn-row" id="studioStylePills"></div>
-            </div>
-
-            <div class="s3d-group">
-              <div class="s3d-label">当前 5 大区域材料（点 3D 物体或下方直接换）</div>
-              <div class="s3d-slot-grid" id="studioSlotButtons"></div>
-            </div>
-
-            <!-- 6. 方案 A/B 快存 -->
-            <div class="s3d-group s3d-ab-bar">
-              <button type="button" class="s3d-chip" id="btnSaveA">存为方案 A</button>
-              <button type="button" class="s3d-chip" id="btnSaveB">存为方案 B</button>
-              <span class="muted small" id="abHint">支持 A/B 实时对比</span>
-            </div>
             </div>
           </aside>
         </div>
       </div>
     </section>
-
-    <!-- 需求向导 Modal -->
-    <div class="modal-backdrop" id="wizardModal" hidden role="dialog" aria-modal="true" aria-labelledby="wizTitle">
-      <div class="modal-card">
-        <button type="button" class="modal-close" id="wizardClose" aria-label="关闭需求向导">×</button>
-        <h3 id="wizTitle" style="margin:0 0 6px;">智能需求向导 · 自动匹配 3D 方案</h3>
-        <p class="muted small" style="margin:0 0 16px;">选择行业、规模、预算档与风格，系统将自动推荐对应平面与主材组合并进入 3D 演示。</p>
-        <div class="form-grid">
-          <div class="field">
-            <label for="wizIndustry">行业 / 空间类型</label>
-            <select id="wizIndustry">
-              <option value="tower">综合商业楼（3层：大堂零售+办公+会议）</option>
-              <option value="office">办公空间（企业总部/研发）</option>
-              <option value="retail">商业零售（临街旗舰店/买手店）</option>
-              <option value="dining">餐饮空间（精品餐厅/轻食咖啡）</option>
-              <option value="showroom">品牌展厅 / 科技展馆</option>
-              <option value="hotel">精品酒店大堂与公区</option>
-              <option value="medical">高端医疗 / 齿科 / 医美诊所</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="wizPeople">预计使用人数 / 峰值客流</label>
-            <input type="number" id="wizPeople" min="5" max="1000" value="60">
-          </div>
-          <div class="field">
-            <label for="wizArea">预计套内面积（㎡）</label>
-            <input type="number" id="wizArea" min="40" max="20000" step="10" value="500">
-          </div>
-          <div class="field">
-            <label for="wizBudget">预算定位档位（示例参考）</label>
-            <select id="wizBudget">
-              <option value="eco">经济实用档（控制单价，高耐用）</option>
-              <option value="balanced" selected>品质平衡档（质感与预算兼顾）</option>
-              <option value="flagship">旗舰标杆档（奢石/高配形象）</option>
-            </select>
-          </div>
-          <div class="field" style="grid-column:1/-1;">
-            <label for="wizStyle">偏好设计风格</label>
-            <select id="wizStyle">
-              <option value="warmwood">原木自然风（温润白橡+木格栅）</option>
-              <option value="minimal">极简科技风（雪白水磨石+超白双玻）</option>
-              <option value="wabi">砂岩侘寂风（罗马洞石米色+长虹玻璃）</option>
-              <option value="executive">沉稳商务风（北美胡桃+深空灰）</option>
-              <option value="medical">洁净康养风（抗菌地胶+鼠尾草绿护眼漆）</option>
-            </select>
-          </div>
-        </div>
-        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:8px;">
-          <button type="button" class="btn btn-primary" id="wizardSubmitBtn">生成推荐方案并进入 3D</button>
-        </div>
-      </div>
-    </div>
-
-    <!-- 方案 A/B 对比 Modal -->
-    <div class="modal-backdrop" id="abCompareModal" hidden role="dialog" aria-modal="true" aria-labelledby="abTitle">
-      <div class="modal-card modal-wide">
-        <button type="button" class="modal-close" id="abClose" aria-label="关闭方案对比">×</button>
-        <h3 id="abTitle" style="margin:0 0 12px;">方案 A / B 实时对比（示例价格）</h3>
-        <div class="ab-grid" id="abCompareBody"></div>
-      </div>
-    </div>
-
-    <!-- 3D 方案摘要与 URL 分享 Modal -->
-    <div class="modal-backdrop" id="summary3dModal" hidden role="dialog" aria-modal="true" aria-labelledby="sum3dTitle">
-      <div class="modal-card modal-wide">
-        <button type="button" class="modal-close" id="summary3dClose" aria-label="关闭方案摘要">×</button>
-        <h3 id="sum3dTitle" style="margin:0 0 12px;">3D 方案摘要与分享链接</h3>
-        <div id="summary3dContent"></div>
-        <div style="display:flex;justify-content:flex-end;gap:10px;margin-top:16px;flex-wrap:wrap;">
-          <button type="button" class="btn btn-primary" id="btnSummaryToLead">携带整套方案预约量尺</button>
-        </div>
-      </div>
-    </div>
 
     <!-- 1. 电影感沉浸式视觉总览 -->
     <section class="hero" aria-label="品牌开场">
@@ -293,7 +175,7 @@
         <h2 class="hero-title">商业空间全体系，<br>所见即所算。</h2>
         <p class="hero-subtitle">覆盖办公、零售、餐饮、酒店、展厅、教育、医疗与洁净室 8 大业态。实时联动选配主材、透明示例估价、128 种写实材料样板与可交互平面方案，让工装决策清晰可控。</p>
         <div class="hero-actions">
-          <button type="button" class="btn btn-primary btn-lg" id="heroOpenWizard">启动需求向导</button>
+          <a href="#studio3d" class="btn btn-primary btn-lg">进入 3D 实时演示</a>
           <a href="#configurator" class="btn btn-glass btn-lg">2D 图层选配</a>
           <a href="#materials" class="btn btn-glass btn-lg">浏览 128 种样板</a>
         </div>
@@ -307,7 +189,7 @@
             <span class="metric-desc">写实纹理材料样板</span>
           </div>
           <div class="metric-item">
-            <span class="metric-num">6 套</span>
+            <span class="metric-num">5 套</span>
             <span class="metric-desc">可交互 SVG 平面图</span>
           </div>
           <div class="metric-item">
