@@ -586,6 +586,7 @@
 
   /* ===== Lead Form ===== */
   function buildPlanSummaryText() {
+    if (window.__GZ3D_OVERRIDE_SUMMARY) return window.__GZ3D_OVERRIDE_SUMMARY;
     const { space, style, chosen, unit, total } = calcPricing();
     const mats = state.prices.dimensions.map((d) => `${d.label}:${chosen[d.key]?.name || "-"}`).join("；");
     return `空间：${space.name}｜风格：${style.name}｜面积：${state.area}㎡｜示例单价：${fmtMoney(unit)}/㎡｜示例总价：${fmtMoney(total)}｜材料：${mats}`;
