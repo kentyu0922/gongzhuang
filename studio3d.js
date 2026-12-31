@@ -590,9 +590,12 @@ class Studio3DApp {
 
       let tex = this.texCache.get(cacheKey);
       if (!tex) {
+        const callbacks = [applyDerived];
         tex = this.texLoader.load(matInfo.thumb, (loaded) => {
-          if (loaded.image) applyDerived(loaded.image);
+          if (loaded.image) callbacks.forEach((cb) => cb(loaded.image));
+          callbacks.length = 0;
         });
+        tex.userData.derivedCallbacks = callbacks;
         tex.colorSpace = THREE.SRGBColorSpace;
         tex.wrapS = tex.wrapT = THREE.RepeatWrapping;
         tex.repeat.set(rx, ry);
@@ -600,6 +603,8 @@ class Studio3DApp {
         this.texCache.set(cacheKey, tex);
       } else if (tex.image) {
         applyDerived(tex.image);
+      } else if (tex.userData.derivedCallbacks) {
+        tex.userData.derivedCallbacks.push(applyDerived);
       }
       pbr.map = tex;
       pbr.color.setHex(0xffffff);
@@ -1365,7 +1370,7 @@ class Studio3DApp {
 
       const flIdx = Math.max(0, (this.state.activeFloor || 1) - 1);
       const fg = this.floorGroups[Math.min(flIdx, this.floorGroups.length - 1)];
-      const eyeY = (fg ? fg.position.y : 0) + 0.24 + 1.60;
+      const eyeY = (fg ? fg.position.y : 0) + 0.28 + 1.60;
       this.camera.position.set(1.8, eyeY, 4.4);
       this.walkYaw = 0.58; // Facing sculptural lobby reception & lounge cleanly
       this.walkPitch = 0.0; // Strictly level horizon!
