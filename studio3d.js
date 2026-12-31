@@ -38,7 +38,7 @@ const PLAN_CONFIGS = {
     basePrice: 1080,
     lead: "40–60 天（示例工期）",
     w: 18.0, d: 12.5, h: 3.6,
-    models: ["office_desk", "office_chair", "laptop", "meeting_table", "dining_chair", "sofa", "lounge_chair", "modern_coffee_table", "cabinet", "plant", "ceiling_lamp", "pendant_lamp", "rug"],
+    models: ["standing_desk", "conference_chair", "monitor", "meeting_table", "dining_chair", "sofa", "lounge_chair", "modern_coffee_table", "cabinet", "plant", "ceiling_lamp", "pendant_lamp", "rug"],
     walkStart: { x: -1.8, z: 4.5, yaw: 0.25 },
     cameras: {
       entry: { pos: [-6.8, 1.78, 4.8], target: [1.5, 1.05, -1.6] },
@@ -100,6 +100,9 @@ const MODEL_MANIFEST = {
   round_table: { url: "./assets/models/round_table.glb", targetH: 0.75 },
   meeting_table: { url: "./assets/models/meeting_table.glb", targetH: 0.75, size: [2.8, 0.75, 1.05] },
   office_desk: { url: "./assets/models/office_desk.glb", targetH: 0.75 },
+  standing_desk: { url: "./assets/models/standing_desk.glb", targetH: 1.05 },
+  conference_chair: { url: "./assets/models/conference_chair.glb", targetH: 0.92 },
+  monitor: { url: "./assets/models/monitor.glb", targetH: 0.46 },
   modern_coffee_table: { url: "./assets/models/modern_coffee_table.glb", targetH: 0.44 },
   cabinet: { url: "./assets/models/cabinet.glb", targetH: 0.92 },
   display_shelf: { url: "./assets/models/display_shelf.glb", targetH: 1.85 },
@@ -234,6 +237,8 @@ class Studio3DApp {
     this.pointerDownPos = { x: 0, y: 0 };
     this.swatchQuery = "";
     this.switchToken = 0;
+    this.planCache = new Map();
+    this.builtPlanId = null;
   }
 
   async init() {
@@ -261,14 +266,15 @@ class Studio3DApp {
     await this.ensureModelsLoaded(cfg.models);
 
     this.modelsLoaded = true;
+    this.builtPlanId = this.state.planId;
     this.populateActivePlanFurniture();
     this.applyLighting(this.state.lighting);
     const loaderEl = $("studioLoadingOverlay");
     if (loaderEl) loaderEl.remove();
     hdriPromise.catch(() => {});
 
-    // Background prefetch remaining models + top textures so later switches are instant
-    this.scheduleBackgroundPrefetch();
+    // Build the other plans in the background so later switches only swap cached scenes
+    this.schedulePlanPrebuild();
   }
 
   checkWebGL() {
@@ -595,6 +601,10 @@ class Studio3DApp {
     let metalness = 0.04;
     let normalScale = 0.55;
     if (cat.includes("金属")) { roughness = 0.30; metalness = 0.76; normalScale = 0.38; }
+    const metalPartition = slot === "partition" && cat.includes("金属");
+    if (metalPartition) { roughness = /拉丝/.test(partitionName) ? 0.26 : 0.18; metalness = 0.92; normalScale = 0.18; }
+    const paintedSilver = metalPartition && matInfo?.id === "mat-051";
+    if (paintedSilver) { roughness = 0.26; metalness = 0.55; }
     else if (cat.includes("石材") || cat.includes("瓷砖")) { roughness = 0.42; metalness = 0.04; normalScale = 0.45; }
     else if (cat.includes("木作")) { roughness = 0.58; metalness = 0.02; normalScale = 0.62; }
     else if (slot === "ceiling") { roughness = 0.86; metalness = 0.01; normalScale = 0.25; }
@@ -608,7 +618,7 @@ class Studio3DApp {
       pbr.side = THREE.DoubleSide;
     }
     pbr.normalScale.set(normalScale, normalScale);
-    pbr.envMapIntensity = slot === "ceiling" ? 0.28 : (cat.includes("金属") ? 0.92 : 0.50);
+    pbr.envMapIntensity = slot === "ceiling" ? 0.28 : (paintedSilver ? 1.7 : (metalPartition ? 2.8 : (cat.includes("金属") ? 0.92 : 0.50)));
     pbr.userData = { slot, matId: matInfo?.id || "", matName: matInfo?.name || "" };
 
     if (!matInfo || !matInfo.thumb) {
@@ -918,7 +928,7 @@ class Studio3DApp {
   placeModel(key, x, y, z, rotY = 0, scale = 1, shadowR = 1.2, customScale = null) {
     const proto = this.modelPrototypes.get(key);
     if (!proto) return null;
-    const furnitureKeys = ["sofa", "lounge_chair", "office_chair", "dining_chair", "bar_stool", "wood_table", "round_table", "meeting_table", "office_desk", "modern_coffee_table", "cabinet", "display_shelf", "metal_shelf"];
+    const furnitureKeys = ["sofa", "lounge_chair", "office_chair", "conference_chair", "dining_chair", "bar_stool", "wood_table", "round_table", "meeting_table", "office_desk", "standing_desk", "modern_coffee_table", "cabinet", "display_shelf", "metal_shelf"];
     const inst = proto.clone(true);
     if (furnitureKeys.includes(key)) {
       inst.userData.furnitureModel = true;
@@ -988,14 +998,14 @@ class Studio3DApp {
       this.placeCeilingGrid(w, d, ceilY, 3, 2);
 
     } else if (this.state.planId === "plan-office-500") {
-      // Open Workstation Zone (West): 2x3 matrix of realistic CC0 metal office desks + chairs + laptops
+      // Open Workstation Zone (West): 2x3 matrix of CC0 wood standing desks + thin monitors + swivel chairs
       const deskXs = [-6.2, -3.4, -0.8];
       const deskZs = [-3.2, 0.8];
       for (const dx of deskXs) {
         for (const dz of deskZs) {
-          this.placeModel("office_desk", dx, fy, dz, 0, 1.0, 1.6);
-          this.placeModel("laptop", dx - 0.12, fy + 0.75, dz - 0.08, 0.1, 0.95, 0);
-          this.placeModel("office_chair", dx, fy, dz + 0.72, Math.PI, 0.98, 0.85);
+          this.placeModel("standing_desk", dx, fy, dz, 0, 1.0, 1.6);
+          this.placeModel("monitor", dx, fy + 1.05, dz - 0.16, 0, 1.0, 0);
+          this.placeModel("conference_chair", dx, fy, dz + 0.78, Math.PI, 0.98, 0.85);
         }
       }
       this.placeModel("cabinet", -7.8, fy, -1.2, Math.PI / 2, 1.05, 1.6);
@@ -1203,6 +1213,100 @@ class Studio3DApp {
     }
   }
 
+  detachPlanContents() {
+    const shellKids = this.shellGroup.children.slice();
+    const furnKids = this.furnitureGroup.children.slice();
+    for (const c of shellKids) this.shellGroup.remove(c);
+    for (const c of furnKids) this.furnitureGroup.remove(c);
+    return {
+      shellKids,
+      furnKids,
+      pickable: this.pickableMeshes,
+      emissive: this.emissiveMats,
+      lights: this.nightLights,
+      floorTopY: this.floorTopY,
+      roomBounds: this.roomBounds,
+    };
+  }
+
+  attachPlanContents(saved) {
+    for (const c of saved.shellKids) this.shellGroup.add(c);
+    for (const c of saved.furnKids) this.furnitureGroup.add(c);
+    this.pickableMeshes = saved.pickable;
+    this.emissiveMats = saved.emissive;
+    this.nightLights = saved.lights;
+    this.floorTopY = saved.floorTopY;
+    this.roomBounds = saved.roomBounds;
+  }
+
+  stashBuiltPlan() {
+    if (!this.builtPlanId) return;
+    if (!this.shellGroup.children.length && !this.furnitureGroup.children.length) return;
+    this.planCache.set(this.builtPlanId, this.detachPlanContents());
+  }
+
+  showCachedPlan(planId) {
+    const saved = this.planCache.get(planId);
+    if (!saved) return false;
+    this.stashBuiltPlan();
+    this.planCache.delete(planId);
+    this.attachPlanContents(saved);
+    this.builtPlanId = planId;
+    return true;
+  }
+
+  warmRenderCurrentPlan() {
+    if (!this.renderer || !this.scene || !this.camera) return;
+    const rt = new THREE.WebGLRenderTarget(8, 8);
+    const prev = this.renderer.getRenderTarget();
+    this.renderer.setRenderTarget(rt);
+    this.renderer.render(this.scene, this.camera);
+    this.renderer.setRenderTarget(prev);
+    rt.dispose();
+  }
+
+  async prebuildPlan(planId) {
+    if (!PLAN_CONFIGS[planId]) return;
+    if (planId === this.builtPlanId || this.planCache.has(planId)) return;
+    await this.ensureModelsLoaded(PLAN_CONFIGS[planId].models);
+    if (planId === this.builtPlanId || this.planCache.has(planId)) return;
+    if (planId === this.state.planId) return;
+    const visibleId = this.builtPlanId;
+    const visibleStatePlan = this.state.planId;
+    this.stashBuiltPlan();
+    this.state.planId = planId;
+    this.buildRoomShell();
+    this.populateActivePlanFurniture();
+    this.builtPlanId = planId;
+    try { this.renderer.compile(this.scene, this.camera); } catch {}
+    this.warmRenderCurrentPlan();
+    this.planCache.set(planId, this.detachPlanContents());
+    this.state.planId = visibleStatePlan;
+    if (visibleId && this.planCache.has(visibleId)) {
+      const saved = this.planCache.get(visibleId);
+      this.planCache.delete(visibleId);
+      this.attachPlanContents(saved);
+      this.builtPlanId = visibleId;
+    }
+    try { this.renderer.compile(this.scene, this.camera); } catch {}
+  }
+
+  schedulePlanPrebuild() {
+    const ids = Object.keys(PLAN_CONFIGS).filter((id) => id !== this.state.planId);
+    let i = 0;
+    const step = () => {
+      if (i >= ids.length) {
+        this.scheduleBackgroundPrefetch();
+        return;
+      }
+      const id = ids[i++];
+      this.prebuildPlan(id).catch(() => {}).finally(() => setTimeout(step, 30));
+    };
+    const start = () => setTimeout(step, 80);
+    if (typeof requestIdleCallback === "function") requestIdleCallback(start, { timeout: 600 });
+    else start();
+  }
+
   async switchPlan(planId) {
     if (!PLAN_CONFIGS[planId] || planId === this.state.planId) return;
     const token = ++this.switchToken;
@@ -1211,14 +1315,24 @@ class Studio3DApp {
     this.renderPlanPills();
     this.updateCostAndUI();
 
-    const cfg = PLAN_CONFIGS[planId];
-    await this.ensureModelsLoaded(cfg.models);
-    if (token !== this.switchToken) return;
-
-    this.buildRoomShell();
-    this.populateActivePlanFurniture();
+    if (this.planCache.has(planId)) {
+      this.showCachedPlan(planId);
+    } else {
+      const cfg = PLAN_CONFIGS[planId];
+      await this.ensureModelsLoaded(cfg.models);
+      if (token !== this.switchToken) return;
+      if (this.planCache.has(planId)) {
+        this.showCachedPlan(planId);
+      } else {
+        this.stashBuiltPlan();
+        this.buildRoomShell();
+        this.populateActivePlanFurniture();
+        this.builtPlanId = planId;
+      }
+    }
     this.applyLighting(this.state.lighting);
     this.setCameraPreset("entry", true);
+    this.renderer.render(this.scene, this.camera);
   }
 
   handleCanvasClick(e) {
@@ -1316,7 +1430,10 @@ class Studio3DApp {
       </button>
     `).join("");
     grid.querySelectorAll(".s3d-swatch-item").forEach((b) => {
-      b.addEventListener("click", () => this.setSlotMaterial(slot, b.dataset.matId));
+      b.addEventListener("click", () => {
+        this.setSlotMaterial(slot, b.dataset.matId);
+        if (this.isMobile && this.state.drawerOpen) this.setDrawerOpen(false);
+      });
     });
   }
 

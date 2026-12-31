@@ -211,6 +211,39 @@
       "file": "assets/models/decor_vase.glb",
       "bytes": 36380,
       "source": "Poly Haven"
+    },
+    {
+      "key": "standing_desk",
+      "id": "standing-desk",
+      "name": "Standing Desk",
+      "authors": "Grab3D",
+      "license": "CC0 1.0",
+      "url": "https://grab3d.com/models/furniture/standing-desk/",
+      "file": "assets/models/standing_desk.glb",
+      "bytes": 55700,
+      "source": "Grab3D Cozy Office Kit"
+    },
+    {
+      "key": "conference_chair",
+      "id": "conference-chair",
+      "name": "Conference Chair",
+      "authors": "Grab3D",
+      "license": "CC0 1.0",
+      "url": "https://grab3d.com/models/furniture/conference-chair/",
+      "file": "assets/models/conference_chair.glb",
+      "bytes": 136892,
+      "source": "Grab3D Cozy Office Kit"
+    },
+    {
+      "key": "monitor",
+      "id": "PvSjEbz11k",
+      "name": "Monitor",
+      "authors": "CreativeTrio",
+      "license": "CC0 1.0",
+      "url": "https://poly.pizza/m/PvSjEbz11k",
+      "file": "assets/models/monitor.glb",
+      "bytes": 3840,
+      "source": "Poly Pizza"
     }
   ],
   "hdri": {
@@ -224,6 +257,6 @@
     "source": "Poly Haven",
     "note": "由 Poly Haven CC0 1.0 原版 1K HDRI 下采样为 512×256 以加速首屏 IBL 加载"
   },
-  "totalModelBytes": 1227508,
+  "totalModelBytes": 1423940,
   "totalAssetBytes": 1637785
 }
