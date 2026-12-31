@@ -586,7 +586,11 @@ class Studio3DApp {
 
   applyMaterialToSlotPBR(pbr, slot, matInfo) {
     const cat = matInfo ? matInfo.category : "";
-    const isGlass = slot === "partition" && (cat.includes("玻璃") || /玻璃|隔断/.test(matInfo?.name || ""));
+    const isGlass = slot === "partition" && cat.includes("玻璃");
+    const partitionName = slot === "partition" ? (matInfo?.name || "") : "";
+    const paintedGlass = isGlass && /烤漆/.test(partitionName);
+    const frostedGlass = isGlass && /磨砂|雾化/.test(partitionName);
+    const tintedGlass = isGlass && matInfo?.colorFamily !== "白色";
     let roughness = 0.62;
     let metalness = 0.04;
     let normalScale = 0.55;
@@ -595,10 +599,14 @@ class Studio3DApp {
     else if (cat.includes("木作")) { roughness = 0.58; metalness = 0.02; normalScale = 0.62; }
     else if (slot === "ceiling") { roughness = 0.86; metalness = 0.01; normalScale = 0.25; }
 
-    pbr.roughness = isGlass ? 0.10 : roughness;
-    pbr.metalness = isGlass ? 0.15 : metalness;
-    pbr.transparent = isGlass;
-    pbr.opacity = isGlass ? 0.38 : 1.0;
+    pbr.roughness = isGlass ? (frostedGlass ? 0.72 : 0.10) : roughness;
+    pbr.metalness = isGlass ? 0.0 : metalness;
+    pbr.transparent = isGlass && !paintedGlass;
+    pbr.opacity = !pbr.transparent ? 1.0 : frostedGlass ? 0.78 : tintedGlass ? 0.68 : /长虹/.test(partitionName) ? 0.48 : 0.25;
+    if (slot === "partition") {
+      pbr.depthWrite = !pbr.transparent || frostedGlass;
+      pbr.side = THREE.DoubleSide;
+    }
     pbr.normalScale.set(normalScale, normalScale);
     pbr.envMapIntensity = slot === "ceiling" ? 0.28 : (cat.includes("金属") ? 0.92 : 0.50);
     pbr.userData = { slot, matId: matInfo?.id || "", matName: matInfo?.name || "" };
@@ -647,11 +655,74 @@ class Studio3DApp {
     }
   }
 
+  applyFurnitureFinish(root) {
+    if (!this.furnitureFinish) return;
+    const finish = this.furnitureFinish;
+    root.traverse((o) => {
+      if (!o.isMesh || !o.material || Array.isArray(o.material)) return;
+      const original = o.userData.originalFurnitureMaterial || o.material;
+      if (!original.map) return;
+      let custom = finish.materials.get(original);
+      if (!custom) {
+        custom = original.clone();
+        custom.onBeforeCompile = (shader) => {
+          Object.assign(shader.uniforms, finish.uniforms);
+          shader.fragmentShader = shader.fragmentShader
+            .replace("#include <map_pars_fragment>", "#include <map_pars_fragment>\nuniform sampler2D furnTex;\nuniform float furnActive;\nuniform vec2 furnSurface;")
+            .replace("#include <map_fragment>", "#include <map_fragment>\n#ifdef USE_MAP\nvec3 furnColor = texture2D(furnTex, vMapUv * vec2(2.2, 2.0)).rgb;\nfloat furnDetail = 0.82 + 0.18 * sqrt(clamp(dot(diffuseColor.rgb, vec3(0.299, 0.587, 0.114)), 0.0, 1.0));\ndiffuseColor.rgb = mix(diffuseColor.rgb, furnColor * furnDetail, furnActive);\n#endif")
+            .replace("#include <roughnessmap_fragment>", "#include <roughnessmap_fragment>\nroughnessFactor = mix(roughnessFactor, furnSurface.x, furnActive);")
+            .replace("#include <metalnessmap_fragment>", "#include <metalnessmap_fragment>\nmetalnessFactor = mix(metalnessFactor, furnSurface.y, furnActive);");
+        };
+        custom.customProgramCacheKey = () => "furniture-finish-v1";
+        finish.materials.set(original, custom);
+      }
+      o.userData.originalFurnitureMaterial = original;
+      o.material = custom;
+    });
+  }
+
+  updateFurnitureFinish(matInfo) {
+    if (!this.furnitureFinish) {
+      this.furnitureFinish = {
+        materials: new Map(),
+        uniforms: {
+          furnTex: { value: null },
+          furnActive: { value: 0 },
+          furnSurface: { value: new THREE.Vector2(0.6, 0.0) },
+        },
+      };
+    }
+    const tex = this.slotMaterials.furniture.map;
+    if (!tex) return;
+    const cat = matInfo.category || "";
+    const apply = () => {
+      if (this.slotMaterials.furniture.userData.matId !== matInfo.id) return;
+      const u = this.furnitureFinish.uniforms;
+      u.furnTex.value = tex;
+      u.furnSurface.value.set(
+        cat.includes("金属") ? 0.32 : cat.includes("织物") ? 0.88 : cat.includes("石材") || cat.includes("玻璃") ? 0.36 : 0.58,
+        cat.includes("金属") ? 0.65 : 0.02
+      );
+      u.furnActive.value = 1;
+    };
+    if (tex.image) apply();
+    else if (tex.userData.callbacks) tex.userData.callbacks.push(apply);
+    for (const o of this.furnitureGroup.children) {
+      if (o.userData.furnitureModel) this.applyFurnitureFinish(o);
+    }
+  }
+
   setSlotMaterial(slot, matId) {
     const matInfo = this.matById.get(matId);
     if (!matInfo || !this.slotMaterials[slot]) return;
     this.state.mats[slot] = matId;
     this.applyMaterialToSlotPBR(this.slotMaterials[slot], slot, matInfo);
+    if (slot === "furniture") this.updateFurnitureFinish(matInfo);
+    if (slot === "partition") {
+      for (const mesh of this.pickableMeshes) {
+        if (mesh.userData.slot === "partition") mesh.castShadow = !this.slotMaterials.partition.transparent;
+      }
+    }
     this.flashVeil(110);
     this.updateCostAndUI();
     this.renderSwatchGrid();
@@ -760,7 +831,8 @@ class Studio3DApp {
       const gMesh = new THREE.Mesh(new THREE.BoxGeometry(0.06, partH, len), this.slotMaterials.partition);
       gMesh.position.set(x, floorY + partH / 2, z);
       gMesh.rotation.y = rotY;
-      gMesh.userData = { slot: "partition", label: "玻璃隔断" };
+      gMesh.userData = { slot: "partition", label: "隔断" };
+      gMesh.castShadow = !this.slotMaterials.partition.transparent;
       this.shellGroup.add(gMesh);
       this.pickableMeshes.push(gMesh);
 
@@ -846,7 +918,12 @@ class Studio3DApp {
   placeModel(key, x, y, z, rotY = 0, scale = 1, shadowR = 1.2, customScale = null) {
     const proto = this.modelPrototypes.get(key);
     if (!proto) return null;
+    const furnitureKeys = ["sofa", "lounge_chair", "office_chair", "dining_chair", "bar_stool", "wood_table", "round_table", "meeting_table", "office_desk", "modern_coffee_table", "cabinet", "display_shelf", "metal_shelf"];
     const inst = proto.clone(true);
+    if (furnitureKeys.includes(key)) {
+      inst.userData.furnitureModel = true;
+      this.applyFurnitureFinish(inst);
+    }
     inst.position.set(x, y, z);
     inst.rotation.y = rotY;
     if (customScale) inst.scale.set(customScale[0], customScale[1], customScale[2]);
