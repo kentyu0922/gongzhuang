@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>筑境工装 · 商业空间装修全体系选配平台</title>
+  <meta name="description" content="商业空间装修全体系：8大工装空间类型、实时选配与示例造价测算、128种写实材料样板库、6套可交互平面方案、在线顾问与量尺预约。">
+  <link rel="preload" as="image" href="img/spaces/hero-main-mobile.webp" media="(max-width: 768px)" type="image/webp">
+  <link rel="preload" as="image" href="img/spaces/hero-main.webp" media="(min-width: 769px)" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="筑境工装首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">
+          <strong>筑境工装</strong>
+          <small>商业空间全体系</small>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#spaces">空间体系</a>
+        <a href="#configurator">在线选配</a>
+        <a href="#materials">材料样板库</a>
+        <a href="#plans">平面方案</a>
+        <a href="#lead-form">预约量尺</a>
+      </nav>
+      <div class="header-actions">
+        <button type="button" class="btn-icon" id="themeToggle" aria-label="切换浅色或深色模式" title="切换浅色/深色模式">
+          <span id="themeIcon" aria-hidden="true">◐</span>
+          <span class="theme-label" id="themeLabel">自动</span>
+        </button>
+        <a href="#lead-form" class="btn btn-primary btn-sm nav-cta">预约量尺</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. 电影感沉浸式首屏 -->
+    <section class="hero" aria-label="品牌开场">
+      <div class="hero-media">
+        <picture>
+          <source media="(max-width: 768px)" srcset="img/spaces/hero-main-mobile.webp" type="image/webp">
+          <img src="img/spaces/hero-main.webp" alt="现代商业空间旗舰中庭实景效果示意" width="1600" height="900" fetchpriority="high" decoding="async" class="hero-img">
+        </picture>
+        <div class="hero-scrim" aria-hidden="true"></div>
+        <span class="hero-tag">效果示意 · 商业建筑空间体系</span>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">COMMERCIAL INTERIOR ARCHITECTURE</p>
+        <h1 class="hero-title">商业空间全体系，<br>所见即所算。</h1>
+        <p class="hero-subtitle">覆盖办公、零售、餐饮、酒店、展厅、教育、医疗与洁净室 8 大业态。实时联动选配主材、透明示例估价、128 种写实材料样板与可交互平面方案，让工装决策清晰可控。</p>
+        <div class="hero-actions">
+          <a href="#configurator" class="btn btn-primary btn-lg">开始空间选配</a>
+          <a href="#materials" class="btn btn-glass btn-lg">浏览 128 种样板</a>
+        </div>
+        <div class="hero-metrics" aria-label="核心体系指标">
+          <div class="metric-item">
+            <span class="metric-num">8 大类</span>
+            <span class="metric-desc">全业态商业空间</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">128 种</span>
+            <span class="metric-desc">写实纹理材料样板</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">6 套</span>
+            <span class="metric-desc">可交互 SVG 平面图</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-num">实时联动</span>
+            <span class="metric-desc">透明示例造价测算</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 8 大商业空间类型总览 -->
+    <section class="section" id="spaces">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">SPACE TYPOLOGIES</p>
+          <h2 class="section-title">八大工装空间体系</h2>
+          <p class="section-desc">点击任意空间类型，立即进入对应业态的风格与六维材料选配器。</p>
+        </div>
+        <div class="space-grid" id="spaceOverviewGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. 实时联动选配器 -->
+    <section class="section section-alt" id="configurator">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">INTERACTIVE CONFIGURATOR</p>
+          <h2 class="section-title">空间选配与实时示例估价</h2>
+          <p class="section-desc">依次选择空间类型、设计风格、建筑面积与六大材料维度，效果图氛围与示例造价同步更新。</p>
+        </div>
+
+        <!-- 空间快速切换胶囊 -->
+        <div class="pill-bar" id="cfgSpacePills" role="tablist" aria-label="选择空间类型"></div>
+
+        <div class="cfg-layout">
+          <!-- 左：写实底图 + 分层遮罩实时联动 -->
+          <div class="cfg-stage-col">
+            <div class="stage-card">
+              <div class="stage-viewport" id="stageViewport">
+                <img id="stageBaseImg" src="img/spaces/space-office.webp" alt="空间选配效果示意" width="1280" height="720" loading="lazy" class="stage-base-img">
+                <!-- 6 层透视区域半透明联动叠层（保留原图建筑光影与细节） -->
+                <div class="stage-overlay overlay-ceiling" id="ovCeiling" aria-hidden="true"></div>
+                <div class="stage-overlay overlay-wall" id="ovWall" aria-hidden="true"></div>
+                <div class="stage-overlay overlay-partition" id="ovPartition" aria-hidden="true"></div>
+                <div class="stage-overlay overlay-floor" id="ovFloor" aria-hidden="true"></div>
+                <div class="stage-overlay overlay-furniture" id="ovFurniture" aria-hidden="true"></div>
+                <div class="stage-overlay overlay-lighting" id="ovLighting" aria-hidden="true"></div>
+
+                <span class="stage-badge">效果示意 · 实时材质联动</span>
+                <div class="stage-caption" id="stageCaption">办公空间 · 极简科技风</div>
+              </div>
+
+              <!-- 价格汇总卡片 -->
+              <div class="price-summary-card">
+                <div class="price-row">
+                  <div>
+                    <div class="price-label">示例估算单价</div>
+                    <div class="price-unit" id="cfgUnitPrice">¥1,785 / ㎡</div>
+                  </div>
+                  <div class="price-total-wrap">
+                    <div class="price-label">预估总造价（示例价格）</div>
+                    <div class="price-total" id="cfgTotalPrice">¥892,500</div>
+                  </div>
+                </div>
+                <div class="price-meta" id="cfgPriceMeta">500 ㎡ · 预计工期 35–55 天（示例工期）</div>
+                <p class="price-note">注：以上全部为示例价格，含基础硬装与所选六维主材估算，实际报价以现场量尺与施工图为准。</p>
+                <div class="price-actions">
+                  <button type="button" class="btn btn-primary" id="btnSyncToForm">携带此配置去预约量尺</button>
+                  <button type="button" class="btn btn-outline" id="btnResetCfg">恢复当前风格默认</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- 当前配置明细条 -->
+            <div class="summary-chips" id="cfgSummaryChips" aria-label="当前选配明细"></div>
+          </div>
+
+          <!-- 右：控制面板 -->
+          <div class="cfg-controls-col">
+            <!-- 步骤 A：风格与面积 -->
+            <div class="control-block">
+              <div class="control-head">
+                <h3>1. 选择设计风格</h3>
+                <span class="control-sub" id="cfgSpaceTitle">办公空间</span>
+              </div>
+              <div class="style-grid" id="cfgStyleGrid"></div>
+            </div>
+
+            <div class="control-block">
+              <div class="control-head">
+                <h3>2. 设定套内面积</h3>
+                <div class="area-input-group">
+                  <input type="number" id="cfgAreaInput" min="40" max="10000" step="10" value="500" aria-label="套内面积（平方米）">
+                  <span>㎡</span>
+                </div>
+              </div>
+              <input type="range" id="cfgAreaRange" min="80" max="5000" step="10" value="500" class="area-slider" aria-label="调整面积滑块">
+              <div class="range-marks">
+                <span id="cfgMinAreaMark">80㎡</span>
+                <span id="cfgMaxAreaMark">5000㎡</span>
+              </div>
+            </div>
+
+            <!-- 步骤 B：6 大维度材料 -->
+            <div class="control-block">
+              <div class="control-head">
+                <h3>3. 六维主材选配</h3>
+                <span class="control-sub">点击小样即时换色与重算示例价</span>
+              </div>
+              <div class="dim-tabs" id="cfgDimTabs" role="tablist" aria-label="材料维度"></div>
+              <div class="swatch-grid" id="cfgSwatchGrid"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 128 种写实材料样板库 -->
+    <section class="section" id="materials">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">MATERIAL LIBRARY</p>
+          <h2 class="section-title">写实材料样板库（<span id="matTotalCount">128</span> 种）</h2>
+          <p class="section-desc">覆盖 10 大商用材质品类，支持按品类、色系、用途与关键词即时筛选。点击任意样板查看规格与示例单价。</p>
+        </div>
+
+        <div class="filter-bar">
+          <div class="search-wrap">
+            <input type="search" id="matSearchInput" placeholder="搜索材料名称、规格或场景（如：雪白、水磨石、洁净室、吸音）" aria-label="搜索材料">
+          </div>
+          <select id="matCatSelect" aria-label="按品类筛选">
+            <option value="">全部品类</option>
+          </select>
+          <select id="matColorSelect" aria-label="按色系筛选">
+            <option value="">全部色系</option>
+          </select>
+          <select id="matUsageSelect" aria-label="按用途筛选">
+            <option value="">全部用途</option>
+          </select>
+          <button type="button" class="btn btn-outline btn-sm" id="matResetBtn">重置筛选</button>
+        </div>
+
+        <div class="filter-status">
+          <span id="matMatchCount">正在加载材料样板…</span>
+          <span class="muted">所有单价均为示例价格</span>
+        </div>
+
+        <div class="material-grid" id="materialGrid"></div>
+
+        <div class="load-more-wrap" id="matLoadMoreWrap">
+          <button type="button" class="btn btn-outline" id="matLoadMoreBtn">加载更多样板</button>
+          <button type="button" class="btn btn-ghost" id="matShowAllBtn">展开全部匹配项</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. 6 套可交互 SVG 平面方案 -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">INTERACTIVE FLOOR PLANS</p>
+          <h2 class="section-title">典型商业空间平面方案（6 套）</h2>
+          <p class="section-desc">点击平面图中的任意功能分区查看面积、动线与机电要点；支持按钮缩放、滚轮缩放与拖拽平移。</p>
+        </div>
+
+        <div class="pill-bar" id="planTabs" role="tablist" aria-label="选择平面方案"></div>
+
+        <div class="plan-layout">
+          <div class="plan-canvas-card">
+            <div class="plan-toolbar">
+              <div class="plan-toolbar-title" id="planCanvasTitle">500㎡ 开放式总部办公</div>
+              <div class="plan-zoom-controls">
+                <button type="button" class="btn-tool" id="planZoomOut" aria-label="缩小平面图">－</button>
+                <span class="zoom-readout" id="planZoomLabel">100%</span>
+                <button type="button" class="btn-tool" id="planZoomIn" aria-label="放大平面图">＋</button>
+                <button type="button" class="btn-tool" id="planZoomReset" aria-label="重置视图">重置</button>
+              </div>
+            </div>
+            <div class="plan-svg-stage" id="planSvgStage" tabindex="0" aria-label="可交互平面图画布，可拖拽和缩放">
+              <svg id="planSvg" viewBox="0 0 800 500" role="img" aria-label="商业空间平面分区示意"></svg>
+            </div>
+            <div class="plan-footer-note">
+              <span>提示：点击分区高亮详情 · 鼠标/手指拖拽可平移 · 按钮或滚轮缩放</span>
+              <span id="planAreaCheck">分区合计：500㎡ / 总面积 500㎡</span>
+            </div>
+          </div>
+
+          <div class="plan-info-col">
+            <div class="plan-detail-card" id="planDetailCard">
+              <div class="plan-meta-row">
+                <span class="badge" id="planSpaceBadge">办公空间</span>
+                <span class="muted" id="planCapacity">约 55–65 人</span>
+              </div>
+              <h3 id="planSummaryTitle">空间布局说明</h3>
+              <p class="plan-summary-text" id="planSummaryText"></p>
+
+              <div class="zone-focus-box" id="zoneFocusBox">
+                <div class="zone-focus-head">
+                  <span class="zone-dot" id="zoneFocusDot"></span>
+                  <strong id="zoneFocusName">请选择左侧分区</strong>
+                  <span class="zone-area-pill" id="zoneFocusArea">-- ㎡</span>
+                </div>
+                <p id="zoneFocusDesc" class="zone-focus-desc"></p>
+                <div id="zoneFocusSpec" class="zone-focus-spec"></div>
+              </div>
+
+              <h4 class="legend-title">分区图例（点击定位）</h4>
+              <ul class="plan-legend" id="planLegend"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. 预约量尺与留资表单 -->
+    <section class="section" id="lead-form">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-eyebrow">PROJECT INQUIRY</p>
+          <h2 class="section-title">预约现场量尺与方案沟通</h2>
+          <p class="section-desc">提交后系统将自动附带您当前的选配方案与示例估算造价，便于顾问提前准备针对性建议。</p>
+        </div>
+
+        <div class="form-layout">
+          <div class="form-card">
+            <form id="inquiryForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="fName">您的姓名 <span class="req">*</span></label>
+                  <input type="text" id="fName" name="name" required placeholder="例如：张先生 / 李女士" autocomplete="name">
+                  <span class="field-error" id="errName"></span>
+                </div>
+                <div class="field">
+                  <label for="fPhone">手机号码 <span class="req">*</span></label>
+                  <input type="tel" id="fPhone" name="phone" required placeholder="请输入 11 位中国大陆手机号" autocomplete="tel" inputmode="numeric">
+                  <span class="field-error" id="errPhone"></span>
+                </div>
+                <div class="field">
+                  <label for="fCompany">公司 / 品牌名称</label>
+                  <input type="text" id="fCompany" name="company" placeholder="选填，例如：某某科技有限公司" autocomplete="organization">
+                </div>
+                <div class="field">
+                  <label for="fSpaceType">空间类型 <span class="req">*</span></label>
+                  <select id="fSpaceType" name="spaceType" required></select>
+                </div>
+                <div class="field">
+                  <label for="fArea">预计套内面积（㎡） <span class="req">*</span></label>
+                  <input type="number" id="fArea" name="area" required min="20" max="50000" step="10" value="500">
+                  <span class="field-error" id="errArea"></span>
+                </div>
+                <div class="field">
+                  <label for="fBudget">预期装修预算区间</label>
+                  <select id="fBudget" name="budget">
+                    <option value="20万以内">20 万以内（示例区间）</option>
+                    <option value="20万-50万">20 万 – 50 万</option>
+                    <option value="50万-100万" selected>50 万 – 100 万</option>
+                    <option value="100万-300万">100 万 – 300 万</option>
+                    <option value="300万以上">300 万以上</option>
+                    <option value="暂不确定，需顾问评估">暂不确定，需顾问评估</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- 中文年/月/日下拉框（避免原生 mm/dd/yyyy） -->
+              <div class="field">
+                <label>期望上门量尺日期（北京时间）</label>
+                <div class="date-select-row">
+                  <select id="fYear" aria-label="期望年份"></select>
+                  <select id="fMonth" aria-label="期望月份"></select>
+                  <select id="fDay" aria-label="期望日期"></select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="fNeeds">项目地址、物业条件或特殊需求</label>
+                <textarea id="fNeeds" name="needs" rows="3" placeholder="例如：上海浦东甲级写字楼、需夜间施工、含 2 间高隔音视频会议室等"></textarea>
+              </div>
+
+              <div class="attached-plan-box">
+                <div class="attached-head">
+                  <strong>将随表单附带的当前选配方案</strong>
+                  <span class="muted">自动同步</span>
+                </div>
+                <p id="formPlanPreview" class="attached-text"></p>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn btn-primary btn-lg" id="fSubmitBtn">提交预约与选配方案</button>
+                <span class="form-hint" id="formGlobalStatus" role="status" aria-live="polite"></span>
+              </div>
+            </form>
+
+            <!-- 提交成功回执 -->
+            <div class="form-success" id="formSuccessBox" hidden>
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <h3>预约需求已提交</h3>
+              <p id="formSuccessDesc"></p>
+              <div class="success-summary" id="formSuccessSummary"></div>
+              <p class="success-contact" id="formSuccessContact"></p>
+              <button type="button" class="btn btn-outline" id="btnNewInquiry">继续提交新需求</button>
+            </div>
+          </div>
+
+          <aside class="form-aside">
+            <div class="aside-card">
+              <h3>透明服务保障（示例说明）</h3>
+              <ul class="check-list">
+                <li><strong>免费初步平面思路：</strong>结合物业机电与消防条件给出动线建议。</li>
+                <li><strong>按图清单计价：</strong>所有主材封样确认，拒绝模糊打包。</li>
+                <li><strong>节点影像留存：</strong>拆改、隐蔽、中期、竣工四阶段透明验收。</li>
+                <li><strong>全业态合规协同：</strong>熟悉写字楼、商场、餐饮、医疗与洁净室物业对接流程。</li>
+              </ul>
+              <div class="aside-divider"></div>
+              <p class="muted small" id="asideDisclaimer"></p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>筑境工装 · 商业空间装修全体系</strong>
+        <p class="muted small">本站所有效果图均标注「效果示意」，所有价格均为「示例价格」，仅供方案选配与演示参考。</p>
+      </div>
+      <div class="footer-links">
+        <a href="#spaces">空间体系</a>
+        <a href="#configurator">在线选配</a>
+        <a href="#materials">材料库</a>
+        <a href="#plans">平面方案</a>
+        <a href="#lead-form">预约量尺</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 底部常驻整合栏（不遮挡正文，正文已留足 padding-bottom） -->
+  <div class="sticky-bar" role="region" aria-label="实时估价与在线顾问快捷栏">
+    <div class="container sticky-inner">
+      <div class="sticky-price-info">
+        <span class="sticky-space" id="stickySpaceName">办公空间 · 500㎡</span>
+        <strong class="sticky-total" id="stickyTotalPrice">¥892,500 <small>示例价格</small></strong>
+      </div>
+      <div class="sticky-actions">
+        <button type="button" class="btn btn-outline btn-sm" id="chatOpenBtn" aria-expanded="false" aria-controls="chatDrawer">
+          <span aria-hidden="true">💬</span> 在线顾问
+        </button>
+        <a href="#lead-form" class="btn btn-primary btn-sm" id="stickyLeadBtn">预约量尺</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 材料详情 Modal -->
+  <div class="modal-backdrop" id="matModal" hidden role="dialog" aria-modal="true" aria-labelledby="matModalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="matModalClose" aria-label="关闭材料详情">×</button>
+      <div class="modal-body">
+        <img id="matModalImg" src="" alt="" width="320" height="240" class="modal-img">
+        <div class="modal-info">
+          <div class="modal-tags" id="matModalTags"></div>
+          <h3 id="matModalTitle"></h3>
+          <div class="modal-color-row">
+            <span class="color-dot" id="matModalColorDot"></span>
+            <span id="matModalColorText"></span>
+          </div>
+          <dl class="modal-dl">
+            <dt>参考规格</dt><dd id="matModalSpec"></dd>
+            <dt>适用场景</dt><dd id="matModalScenes"></dd>
+            <dt>示例单价</dt><dd id="matModalPrice"></dd>
+          </dl>
+          <p class="muted small">注：屏幕色温与实景照明存在差异，正式施工前请以签字实物封样为准。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 智能客服浮窗（纯前端预设 32 条工装问答） -->
+  <section class="chat-drawer" id="chatDrawer" hidden role="dialog" aria-label="工装智能客服">
+    <div class="chat-header">
+      <div>
+        <strong>工装在线顾问</strong>
+        <small>预设 32 条工装专业问答 · 示例话术</small>
+      </div>
+      <button type="button" class="chat-close" id="chatCloseBtn" aria-label="关闭客服窗口">×</button>
+    </div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+    <div class="chat-quick" id="chatQuickTopics"></div>
+    <form class="chat-input-bar" id="chatForm">
+      <input type="text" id="chatInput" placeholder="输入问题，如：消防报批、工期、隔音、洁净室…" autocomplete="off" aria-label="输入客服问题">
+      <button type="submit" class="btn btn-primary btn-sm">发送</button>
+    </form>
+  </section>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

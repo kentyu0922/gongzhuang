@@ -1,0 +1,887 @@
+{
+  "currency": "¥",
+  "priceLabel": "示例价格",
+  "disclaimer": "所有金额均为示例价格，含基础硬装与所选主材估算，不含特殊消防改造、大型暖通主机及软装采购；最终以现场量尺报价为准。",
+  "spaces": [
+    {
+      "id": "office",
+      "name": "办公空间",
+      "en": "OFFICE",
+      "tagline": "开放高效 · 声学降噪 · 灵活协作",
+      "image": "img/spaces/space-office.webp",
+      "defaultArea": 500,
+      "minArea": 80,
+      "maxArea": 5000,
+      "basePricePerSqm": 980,
+      "leadTime": "35–55 天（示例工期）",
+      "styles": [
+        {
+          "id": "minimal",
+          "name": "极简科技风",
+          "desc": "浅灰微水泥与超白双玻隔断，线性无主灯",
+          "deltaPerSqm": 120,
+          "defaults": {
+            "floor": "fl-carpet-grey",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-alu-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "warmwood",
+          "name": "原木自然风",
+          "desc": "北欧白橡木格栅配燕麦色声学软包，柔和护眼",
+          "deltaPerSqm": 160,
+          "defaults": {
+            "floor": "fl-oak-plank",
+            "wall": "wl-wood-slat",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-wood-walnut"
+          }
+        },
+        {
+          "id": "executive",
+          "name": "沉稳商务风",
+          "desc": "胡桃木饰面与深空灰静音方块毯，凸显总部气场",
+          "deltaPerSqm": 240,
+          "defaults": {
+            "floor": "fl-carpet-dark",
+            "wall": "wl-wood-walnut",
+            "ceiling": "cl-alu-dark",
+            "partition": "pt-glass-dark",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-stone-black"
+          }
+        },
+        {
+          "id": "creative",
+          "name": "工业协作风",
+          "desc": "清水混凝土墙板、裸顶喷涂与鼠尾草绿声学模块",
+          "deltaPerSqm": 90,
+          "defaults": {
+            "floor": "fl-microcement-grey",
+            "wall": "wl-concrete-grey",
+            "ceiling": "cl-open-grey",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-gun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "retail",
+      "name": "商业零售",
+      "en": "RETAIL",
+      "tagline": "高质感展陈 · 精准光束 · 品牌记忆",
+      "image": "img/spaces/space-retail.webp",
+      "defaultArea": 180,
+      "minArea": 40,
+      "maxArea": 2000,
+      "basePricePerSqm": 1280,
+      "leadTime": "25–40 天（示例工期）",
+      "styles": [
+        {
+          "id": "gallery",
+          "name": "美术馆极简",
+          "desc": "雪白水磨石与无缝微水泥，把视觉留给商品",
+          "deltaPerSqm": 180,
+          "defaults": {
+            "floor": "fl-terrazzo-white",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-stone-white"
+          }
+        },
+        {
+          "id": "wabi",
+          "name": "砂岩侘寂风",
+          "desc": "罗马洞石砂岩米岩板配暖橡木展桌，温润高级",
+          "deltaPerSqm": 220,
+          "defaults": {
+            "floor": "fl-stone-sand",
+            "wall": "wl-stone-sand",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-wood-oak"
+          }
+        },
+        {
+          "id": "flagship",
+          "name": "先锋金属风",
+          "desc": "阳极氧化拉丝铝板与深空灰地坪，未来感橱窗",
+          "deltaPerSqm": 260,
+          "defaults": {
+            "floor": "fl-microcement-dark",
+            "wall": "wl-metal-silver",
+            "ceiling": "cl-alu-dark",
+            "partition": "pt-glass-dark",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "botanical",
+          "name": "自然买手店",
+          "desc": "鼠尾草绿艺术肌理墙与人字拼木地板",
+          "deltaPerSqm": 190,
+          "defaults": {
+            "floor": "fl-oak-plank",
+            "wall": "wl-paint-sage",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-wood-walnut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dining",
+      "name": "餐饮空间",
+      "en": "DINING",
+      "tagline": "氛围光影 · 防油易洁 · 高翻台动线",
+      "image": "img/spaces/space-dining.webp",
+      "defaultArea": 320,
+      "minArea": 60,
+      "maxArea": 2500,
+      "basePricePerSqm": 1450,
+      "leadTime": "35–50 天（示例工期）",
+      "styles": [
+        {
+          "id": "bistro",
+          "name": "当代精品 Bistro",
+          "desc": "暖胡桃木与砂岩米石砖，2700K 重点餐桌光",
+          "deltaPerSqm": 210,
+          "defaults": {
+            "floor": "fl-stone-sand",
+            "wall": "wl-wood-walnut",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-wood-walnut"
+          }
+        },
+        {
+          "id": "terracotta",
+          "name": "赤陶地中海",
+          "desc": "赤陶红艺术灰泥墙面搭配哑光水磨石地面",
+          "deltaPerSqm": 180,
+          "defaults": {
+            "floor": "fl-terrazzo-white",
+            "wall": "wl-terracotta",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-wood-oak"
+          }
+        },
+        {
+          "id": "zen",
+          "name": "东方茶室/轻食",
+          "desc": "原木白蜡格栅、鼠尾草绿肌理漆与米色石材",
+          "deltaPerSqm": 200,
+          "defaults": {
+            "floor": "fl-oak-plank",
+            "wall": "wl-paint-sage",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-wood-screen",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-wood-oak"
+          }
+        },
+        {
+          "id": "lounge",
+          "name": "暗调餐酒吧",
+          "desc": "深空灰水磨石与拉丝古铜金属吧台，强对比氛围",
+          "deltaPerSqm": 280,
+          "defaults": {
+            "floor": "fl-microcement-dark",
+            "wall": "wl-concrete-grey",
+            "ceiling": "cl-alu-dark",
+            "partition": "pt-glass-dark",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-stone-black"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hotel",
+      "name": "酒店空间",
+      "en": "HOTEL",
+      "tagline": "归属仪式感 · 静音隔声 · 经久耐用",
+      "image": "img/spaces/space-hotel.webp",
+      "defaultArea": 800,
+      "minArea": 200,
+      "maxArea": 10000,
+      "basePricePerSqm": 1680,
+      "leadTime": "60–95 天（示例工期）",
+      "styles": [
+        {
+          "id": "luxury",
+          "name": "现代奢石大堂",
+          "desc": "雪山白大理石、香槟金铝蜂窝板与暗藏洗墙灯",
+          "deltaPerSqm": 340,
+          "defaults": {
+            "floor": "fl-stone-white",
+            "wall": "wl-stone-sand",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-stone-white"
+          }
+        },
+        {
+          "id": "boutique",
+          "name": "东方设计酒店",
+          "desc": "北美暖胡桃饰面、燕麦亚麻软包与温润石材",
+          "deltaPerSqm": 290,
+          "defaults": {
+            "floor": "fl-stone-sand",
+            "wall": "wl-wood-walnut",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-wood-screen",
+            "lighting": "lt-2700k-warm",
+            "furniture": "fn-wood-walnut"
+          }
+        },
+        {
+          "id": "business",
+          "name": "高效商务精选",
+          "desc": "浅灰莱姆石与抗污尼龙地毯，兼顾品质与维护",
+          "deltaPerSqm": 160,
+          "defaults": {
+            "floor": "fl-carpet-grey",
+            "wall": "wl-fabric-oat",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-metal-gun"
+          }
+        }
+      ]
+    },
+    {
+      "id": "showroom",
+      "name": "展厅空间",
+      "en": "SHOWROOM",
+      "tagline": "叙事动线 · 博物馆级光效 · 品牌势能",
+      "image": "img/spaces/space-showroom.webp",
+      "defaultArea": 400,
+      "minArea": 100,
+      "maxArea": 5000,
+      "basePricePerSqm": 1520,
+      "leadTime": "35–60 天（示例工期）",
+      "styles": [
+        {
+          "id": "tech",
+          "name": "科技旗舰展馆",
+          "desc": "深空灰无缝微水泥、拉丝金属墙与高显指轨道光",
+          "deltaPerSqm": 260,
+          "defaults": {
+            "floor": "fl-microcement-dark",
+            "wall": "wl-metal-silver",
+            "ceiling": "cl-alu-dark",
+            "partition": "pt-glass-dark",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "museum",
+          "name": "白盒艺术展廊",
+          "desc": "云朵白微水泥与雪白无光墙，极致衬托展品",
+          "deltaPerSqm": 190,
+          "defaults": {
+            "floor": "fl-terrazzo-white",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-stone-white"
+          }
+        },
+        {
+          "id": "brand",
+          "name": "温润建筑展厅",
+          "desc": "莱姆石大板、原木展台与自然漫反射照明",
+          "deltaPerSqm": 230,
+          "defaults": {
+            "floor": "fl-stone-sand",
+            "wall": "wl-stone-sand",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-wood-oak"
+          }
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "name": "教育空间",
+      "en": "EDUCATION",
+      "tagline": "护眼无眩光 · 环保零醛 · 声学吸音",
+      "image": "img/spaces/space-education.webp",
+      "defaultArea": 450,
+      "minArea": 100,
+      "maxArea": 4000,
+      "basePricePerSqm": 1050,
+      "leadTime": "30–50 天（示例工期）",
+      "styles": [
+        {
+          "id": "nordic",
+          "name": "北欧自然学堂",
+          "desc": "防滑枫木/橡木地板、鼠尾草绿护眼漆与吸音板",
+          "deltaPerSqm": 140,
+          "defaults": {
+            "floor": "fl-oak-plank",
+            "wall": "wl-paint-sage",
+            "ceiling": "cl-acoustic-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-wood-oak"
+          }
+        },
+        {
+          "id": "stem",
+          "name": "国际科创教室",
+          "desc": "静音PVC地胶、磁吸烤漆玻璃白板墙与模块化顶",
+          "deltaPerSqm": 160,
+          "defaults": {
+            "floor": "fl-pvc-grey",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-alu-white",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "academy",
+          "name": "人文研修学院",
+          "desc": "暖灰吸音织物软包、木格栅顶与柔和中性光",
+          "deltaPerSqm": 190,
+          "defaults": {
+            "floor": "fl-carpet-grey",
+            "wall": "wl-fabric-oat",
+            "ceiling": "cl-wood-slat",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-wood-walnut"
+          }
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "医疗空间",
+      "en": "MEDICAL",
+      "tagline": "院感合规 · 抗菌无缝 · 舒缓去焦虑",
+      "image": "img/spaces/space-medical.webp",
+      "defaultArea": 360,
+      "minArea": 100,
+      "maxArea": 3000,
+      "basePricePerSqm": 1620,
+      "leadTime": "45–70 天（示例工期）",
+      "styles": [
+        {
+          "id": "wellness",
+          "name": "酒店化康养诊所",
+          "desc": "奶白抗菌PVC地胶、暖象牙白护墙与柔光照明",
+          "deltaPerSqm": 220,
+          "defaults": {
+            "floor": "fl-pvc-white",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-acoustic-white",
+            "partition": "pt-glass-frosted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-stone-white"
+          }
+        },
+        {
+          "id": "serene",
+          "name": "自然疗愈医美",
+          "desc": "砂岩米无缝聚氨酯地坪与鼠尾草绿舒缓墙面",
+          "deltaPerSqm": 260,
+          "defaults": {
+            "floor": "fl-stone-sand",
+            "wall": "wl-paint-sage",
+            "ceiling": "cl-gypsum-white",
+            "partition": "pt-glass-fluted",
+            "lighting": "lt-3500k-track",
+            "furniture": "fn-wood-oak"
+          }
+        },
+        {
+          "id": "clinical",
+          "name": "高标齿科/专科",
+          "desc": "同质透心热焊地胶、无孔人造石台面与雾面隐私隔断",
+          "deltaPerSqm": 180,
+          "defaults": {
+            "floor": "fl-pvc-grey",
+            "wall": "wl-paint-white",
+            "ceiling": "cl-alu-white",
+            "partition": "pt-glass-frosted",
+            "lighting": "lt-5000k-clean",
+            "furniture": "fn-stone-white"
+          }
+        }
+      ]
+    },
+    {
+      "id": "industrial",
+      "name": "工业/洁净室",
+      "en": "INDUSTRIAL & CLEANROOM",
+      "tagline": "防静电无尘 · ISO洁净 · 机电易维护",
+      "image": "img/spaces/space-industrial.webp",
+      "defaultArea": 600,
+      "minArea": 150,
+      "maxArea": 10000,
+      "basePricePerSqm": 1850,
+      "leadTime": "45–80 天（示例工期）",
+      "styles": [
+        {
+          "id": "iso7",
+          "name": "ISO7 万级洁净研发",
+          "desc": "防静电环氧自流平、50mm彩钢夹芯板与齐平观察窗",
+          "deltaPerSqm": 240,
+          "defaults": {
+            "floor": "fl-epoxy-grey",
+            "wall": "wl-cleanroom-white",
+            "ceiling": "cl-alu-white",
+            "partition": "pt-glass-clean",
+            "lighting": "lt-5000k-clean",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "lab",
+          "name": "精密电子/生物实验室",
+          "desc": "工业洁净蓝无溶剂环氧与304抗菌不锈钢台面",
+          "deltaPerSqm": 310,
+          "defaults": {
+            "floor": "fl-epoxy-blue",
+            "wall": "wl-cleanroom-white",
+            "ceiling": "cl-alu-white",
+            "partition": "pt-glass-clean",
+            "lighting": "lt-5000k-clean",
+            "furniture": "fn-metal-silver"
+          }
+        },
+        {
+          "id": "factory",
+          "name": "现代展示型智造车间",
+          "desc": "深空灰聚氨酯重载地坪配通透参观走廊玻璃",
+          "deltaPerSqm": 180,
+          "defaults": {
+            "floor": "fl-microcement-dark",
+            "wall": "wl-concrete-grey",
+            "ceiling": "cl-alu-dark",
+            "partition": "pt-glass-clear",
+            "lighting": "lt-4000k-linear",
+            "furniture": "fn-metal-gun"
+          }
+        }
+      ]
+    }
+  ],
+  "dimensions": [
+    {
+      "key": "floor",
+      "label": "地面材料",
+      "options": [
+        {
+          "id": "fl-oak-plank",
+          "name": "北欧白橡实木复合地板",
+          "deltaPerSqm": 140,
+          "color": "#D6C3A5",
+          "thumb": "img/textures/mat-001.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "fl-terrazzo-white",
+          "name": "雪白细骨料哑光水磨石",
+          "deltaPerSqm": 190,
+          "color": "#F1EFEA",
+          "thumb": "img/textures/mat-069.webp",
+          "opacity": 0.36
+        },
+        {
+          "id": "fl-stone-sand",
+          "name": "米色石砖哑光防滑砖",
+          "deltaPerSqm": 130,
+          "color": "#D9CEBC",
+          "thumb": "img/textures/mat-070.webp",
+          "opacity": 0.4
+        },
+        {
+          "id": "fl-stone-white",
+          "name": "雪山白大理石大板",
+          "deltaPerSqm": 320,
+          "color": "#F2F0EC",
+          "thumb": "img/textures/mat-017.webp",
+          "opacity": 0.38
+        },
+        {
+          "id": "fl-carpet-grey",
+          "name": "浅银灰商用方块地毯",
+          "deltaPerSqm": 85,
+          "color": "#B8BCC0",
+          "thumb": "img/textures/mat-083.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "fl-carpet-dark",
+          "name": "深空灰静音方块地毯",
+          "deltaPerSqm": 105,
+          "color": "#45494F",
+          "thumb": "img/textures/mat-084.webp",
+          "opacity": 0.48
+        },
+        {
+          "id": "fl-microcement-grey",
+          "name": "工业中灰无缝自流平",
+          "deltaPerSqm": 110,
+          "color": "#8E9092",
+          "thumb": "img/textures/mat-034.webp",
+          "opacity": 0.44
+        },
+        {
+          "id": "fl-microcement-dark",
+          "name": "深空灰重度耐磨微水泥",
+          "deltaPerSqm": 185,
+          "color": "#484B4F",
+          "thumb": "img/textures/mat-035.webp",
+          "opacity": 0.48
+        },
+        {
+          "id": "fl-pvc-white",
+          "name": "奶白医用抗菌PVC地胶",
+          "deltaPerSqm": 95,
+          "color": "#EBEAE4",
+          "thumb": "img/textures/mat-118.webp",
+          "opacity": 0.38
+        },
+        {
+          "id": "fl-pvc-grey",
+          "name": "浅灰同质透心PVC卷材",
+          "deltaPerSqm": 80,
+          "color": "#C4C7CA",
+          "thumb": "img/textures/mat-117.webp",
+          "opacity": 0.4
+        },
+        {
+          "id": "fl-epoxy-grey",
+          "name": "浅灰防静电环氧自流平",
+          "deltaPerSqm": 120,
+          "color": "#B9C0C4",
+          "thumb": "img/textures/mat-120.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "fl-epoxy-blue",
+          "name": "洁净蓝无溶剂环氧地坪",
+          "deltaPerSqm": 135,
+          "color": "#7D9AB0",
+          "thumb": "img/textures/mat-121.webp",
+          "opacity": 0.46
+        }
+      ]
+    },
+    {
+      "key": "wall",
+      "label": "墙面饰面",
+      "options": [
+        {
+          "id": "wl-paint-white",
+          "name": "雪白无机抗菌乳胶漆",
+          "deltaPerSqm": 45,
+          "color": "#F4F3EF",
+          "thumb": "img/textures/mat-107.webp",
+          "opacity": 0.3
+        },
+        {
+          "id": "wl-paint-sage",
+          "name": "鼠尾草绿哑光低VOC漆",
+          "deltaPerSqm": 65,
+          "color": "#8A9A7B",
+          "thumb": "img/textures/mat-110.webp",
+          "opacity": 0.44
+        },
+        {
+          "id": "wl-stone-sand",
+          "name": "罗马洞石砂岩米岩板",
+          "deltaPerSqm": 260,
+          "color": "#D9CDB8",
+          "thumb": "img/textures/mat-018.webp",
+          "opacity": 0.4
+        },
+        {
+          "id": "wl-wood-slat",
+          "name": "原木白蜡垂直木格栅",
+          "deltaPerSqm": 190,
+          "color": "#DECAB0",
+          "thumb": "img/textures/mat-006.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "wl-wood-walnut",
+          "name": "北美暖胡桃实木饰面",
+          "deltaPerSqm": 250,
+          "color": "#6E523E",
+          "thumb": "img/textures/mat-003.webp",
+          "opacity": 0.46
+        },
+        {
+          "id": "wl-concrete-grey",
+          "name": "浅灰清水混凝土墙板",
+          "deltaPerSqm": 170,
+          "color": "#B8B9B6",
+          "thumb": "img/textures/mat-032.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "wl-metal-silver",
+          "name": "阳极氧化银拉丝铝板",
+          "deltaPerSqm": 220,
+          "color": "#C6C9CC",
+          "thumb": "img/textures/mat-043.webp",
+          "opacity": 0.38
+        },
+        {
+          "id": "wl-fabric-oat",
+          "name": "燕麦米声学亚麻软包",
+          "deltaPerSqm": 160,
+          "color": "#D8CFC2",
+          "thumb": "img/textures/mat-057.webp",
+          "opacity": 0.38
+        },
+        {
+          "id": "wl-terracotta",
+          "name": "赤陶暖棕艺术肌理墙",
+          "deltaPerSqm": 140,
+          "color": "#B4725B",
+          "thumb": "img/textures/mat-114.webp",
+          "opacity": 0.44
+        },
+        {
+          "id": "wl-cleanroom-white",
+          "name": "洁净室彩钢夹芯墙板",
+          "deltaPerSqm": 180,
+          "color": "#F3F5F6",
+          "thumb": "img/textures/mat-055.webp",
+          "opacity": 0.34
+        }
+      ]
+    },
+    {
+      "key": "ceiling",
+      "label": "天花吊顶",
+      "options": [
+        {
+          "id": "cl-gypsum-white",
+          "name": "雪白双层防火石膏板平顶",
+          "deltaPerSqm": 95,
+          "color": "#F4F3EF",
+          "thumb": "img/textures/mat-107.webp",
+          "opacity": 0.28
+        },
+        {
+          "id": "cl-alu-white",
+          "name": "雪白穿孔吸音铝扣板",
+          "deltaPerSqm": 120,
+          "color": "#F2F3F4",
+          "thumb": "img/textures/mat-046.webp",
+          "opacity": 0.3
+        },
+        {
+          "id": "cl-alu-dark",
+          "name": "深空灰氟碳烤漆铝方通",
+          "deltaPerSqm": 165,
+          "color": "#43464B",
+          "thumb": "img/textures/mat-045.webp",
+          "opacity": 0.45
+        },
+        {
+          "id": "cl-wood-slat",
+          "name": "原木/烟熏声学木格栅顶",
+          "deltaPerSqm": 210,
+          "color": "#D6C3A5",
+          "thumb": "img/textures/mat-005.webp",
+          "opacity": 0.4
+        },
+        {
+          "id": "cl-acoustic-white",
+          "name": "雪白防污吸音玻纤顶",
+          "deltaPerSqm": 140,
+          "color": "#F2F2EF",
+          "thumb": "img/textures/mat-061.webp",
+          "opacity": 0.28
+        },
+        {
+          "id": "cl-open-grey",
+          "name": "工业裸顶消光灰喷涂",
+          "deltaPerSqm": 65,
+          "color": "#7A7D77",
+          "thumb": "img/textures/mat-042.webp",
+          "opacity": 0.42
+        }
+      ]
+    },
+    {
+      "key": "partition",
+      "label": "隔断系统",
+      "options": [
+        {
+          "id": "pt-glass-clear",
+          "name": "超白12mm双层钢化隔断",
+          "deltaPerSqm": 150,
+          "color": "#EAF0F2",
+          "thumb": "img/textures/mat-095.webp",
+          "opacity": 0.26
+        },
+        {
+          "id": "pt-glass-fluted",
+          "name": "长虹压花超白艺术玻璃",
+          "deltaPerSqm": 170,
+          "color": "#E4EAEB",
+          "thumb": "img/textures/mat-096.webp",
+          "opacity": 0.34
+        },
+        {
+          "id": "pt-glass-frosted",
+          "name": "雾面磨砂隐私办公玻璃",
+          "deltaPerSqm": 140,
+          "color": "#E5E8EA",
+          "thumb": "img/textures/mat-097.webp",
+          "opacity": 0.34
+        },
+        {
+          "id": "pt-glass-dark",
+          "name": "深空灰镀膜双玻百叶",
+          "deltaPerSqm": 210,
+          "color": "#565B62",
+          "thumb": "img/textures/mat-098.webp",
+          "opacity": 0.44
+        },
+        {
+          "id": "pt-wood-screen",
+          "name": "实木格栅半透屏风隔断",
+          "deltaPerSqm": 185,
+          "color": "#DECAB0",
+          "thumb": "img/textures/mat-006.webp",
+          "opacity": 0.42
+        },
+        {
+          "id": "pt-glass-clean",
+          "name": "洁净室齐平双层观察窗",
+          "deltaPerSqm": 195,
+          "color": "#E2ECEF",
+          "thumb": "img/textures/mat-101.webp",
+          "opacity": 0.3
+        }
+      ]
+    },
+    {
+      "key": "lighting",
+      "label": "灯光照明",
+      "options": [
+        {
+          "id": "lt-2700k-warm",
+          "name": "2700K 暖光重点洗墙氛围",
+          "deltaPerSqm": 135,
+          "color": "#FFD9A0",
+          "thumb": "img/textures/mat-044.webp",
+          "opacity": 0.22
+        },
+        {
+          "id": "lt-3500k-track",
+          "name": "3500K 高显指商业磁吸轨道",
+          "deltaPerSqm": 150,
+          "color": "#FFF0D6",
+          "thumb": "img/textures/mat-029.webp",
+          "opacity": 0.14
+        },
+        {
+          "id": "lt-4000k-linear",
+          "name": "4000K 无眩光办公线性照明",
+          "deltaPerSqm": 115,
+          "color": "#F4F8FF",
+          "thumb": "img/textures/mat-046.webp",
+          "opacity": 0.12
+        },
+        {
+          "id": "lt-5000k-clean",
+          "name": "5000K 洁净室平板防尘灯",
+          "deltaPerSqm": 125,
+          "color": "#E3F2FF",
+          "thumb": "img/textures/mat-055.webp",
+          "opacity": 0.18
+        }
+      ]
+    },
+    {
+      "key": "furniture",
+      "label": "定制家具与五金",
+      "options": [
+        {
+          "id": "fn-wood-oak",
+          "name": "原木白橡定制柜 + 哑光五金",
+          "deltaPerSqm": 160,
+          "color": "#D6C3A5",
+          "thumb": "img/textures/mat-001.webp",
+          "opacity": 0.38
+        },
+        {
+          "id": "fn-wood-walnut",
+          "name": "黑胡桃木作前台 + 古铜五金",
+          "deltaPerSqm": 230,
+          "color": "#5D4434",
+          "thumb": "img/textures/mat-014.webp",
+          "opacity": 0.44
+        },
+        {
+          "id": "fn-stone-white",
+          "name": "雪白无孔石英石台面套装",
+          "deltaPerSqm": 210,
+          "color": "#EFECE7",
+          "thumb": "img/textures/mat-029.webp",
+          "opacity": 0.32
+        },
+        {
+          "id": "fn-stone-black",
+          "name": "曜石黑防指纹岩板吧台/展台",
+          "deltaPerSqm": 260,
+          "color": "#2D2F33",
+          "thumb": "img/textures/mat-020.webp",
+          "opacity": 0.46
+        },
+        {
+          "id": "fn-metal-silver",
+          "name": "阳极氧化铝/304不锈钢模块",
+          "deltaPerSqm": 195,
+          "color": "#C6C9CC",
+          "thumb": "img/textures/mat-049.webp",
+          "opacity": 0.36
+        },
+        {
+          "id": "fn-metal-gun",
+          "name": "枪灰拉丝门控 + 深空灰柜体",
+          "deltaPerSqm": 180,
+          "color": "#52565C",
+          "thumb": "img/textures/mat-056.webp",
+          "opacity": 0.44
+        }
+      ]
+    }
+  ]
+}

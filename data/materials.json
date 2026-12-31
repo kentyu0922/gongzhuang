@@ -1,0 +1,2114 @@
+{
+  "total": 128,
+  "priceNote": "以下均为示例单价，实际造价以现场量尺与施工图深化为准",
+  "items": [
+    {
+      "id": "mat-001",
+      "name": "北欧白橡实木复合地板",
+      "category": "木作饰面",
+      "colorFamily": "原木色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "1210×195×15mm E0级",
+      "scenes": "办公、零售、教育",
+      "pricePerSqm": 320,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D6C3A5",
+      "actualHex": "#D5C3A4",
+      "thumb": "img/textures/mat-001.webp"
+    },
+    {
+      "id": "mat-002",
+      "name": "浅原木人字拼橡木地板",
+      "category": "木作饰面",
+      "colorFamily": "原木色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "600×120×15mm 锁扣",
+      "scenes": "精品零售、展厅、餐饮",
+      "pricePerSqm": 420,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#CDB593",
+      "actualHex": "#CCB493",
+      "thumb": "img/textures/mat-002.webp"
+    },
+    {
+      "id": "mat-003",
+      "name": "北美暖胡桃实木饰面板",
+      "category": "木作饰面",
+      "colorFamily": "棕色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "2440×1220×18mm 哑光开放漆",
+      "scenes": "酒店大堂、高管办公、餐饮",
+      "pricePerSqm": 480,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#6E523E",
+      "actualHex": "#6E523E",
+      "thumb": "img/textures/mat-003.webp"
+    },
+    {
+      "id": "mat-004",
+      "name": "焦糖柚木商用强化地板",
+      "category": "木作饰面",
+      "colorFamily": "棕色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "1215×196×12mm AC5商用耐磨",
+      "scenes": "餐饮、零售、展厅",
+      "pricePerSqm": 260,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#9E6B43",
+      "actualHex": "#9D6B43",
+      "thumb": "img/textures/mat-004.webp"
+    },
+    {
+      "id": "mat-005",
+      "name": "烟熏灰橡木吸音木格栅",
+      "category": "木作饰面",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "2400×600×21mm 含背衬吸音毡",
+      "scenes": "办公会议室、酒店、展厅",
+      "pricePerSqm": 390,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#857E77",
+      "actualHex": "#847D76",
+      "thumb": "img/textures/mat-005.webp"
+    },
+    {
+      "id": "mat-006",
+      "name": "原木白蜡垂直木格栅",
+      "category": "木作饰面",
+      "colorFamily": "原木色",
+      "usages": [
+        "墙面",
+        "天花",
+        "隔断"
+      ],
+      "spec": "2700×600×24mm 阻燃B1级",
+      "scenes": "办公中庭、餐饮、教育",
+      "pricePerSqm": 360,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#DECAB0",
+      "actualHex": "#DCC9AF",
+      "thumb": "img/textures/mat-006.webp"
+    },
+    {
+      "id": "mat-007",
+      "name": "炭烧深胡桃人字拼地板",
+      "category": "木作饰面",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "600×120×15mm 商业耐磨层",
+      "scenes": "高端餐饮、精品酒店、会所",
+      "pricePerSqm": 490,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#4A3A31",
+      "actualHex": "#4A3A30",
+      "thumb": "img/textures/mat-007.webp"
+    },
+    {
+      "id": "mat-008",
+      "name": "雪白水洗橡木饰面板",
+      "category": "木作饰面",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "2440×1220×12mm 防污哑光",
+      "scenes": "医疗诊所、极简零售、办公",
+      "pricePerSqm": 350,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EFECE6",
+      "actualHex": "#F0ECE6",
+      "thumb": "img/textures/mat-008.webp"
+    },
+    {
+      "id": "mat-009",
+      "name": "蜂蜜枫木运动/教学地板",
+      "category": "木作饰面",
+      "colorFamily": "原木色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "1800×130×22mm 防滑缓震",
+      "scenes": "教育培训、多功能教室",
+      "pricePerSqm": 340,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D9B382",
+      "actualHex": "#D8B382",
+      "thumb": "img/textures/mat-009.webp"
+    },
+    {
+      "id": "mat-010",
+      "name": "鼠尾草绿擦色木饰面",
+      "category": "木作饰面",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "2440×1220×15mm 环保水性漆",
+      "scenes": "轻食餐饮、创意办公、诊所",
+      "pricePerSqm": 410,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8A9A7B",
+      "actualHex": "#8A9A7C",
+      "thumb": "img/textures/mat-010.webp"
+    },
+    {
+      "id": "mat-011",
+      "name": "深空灰染色科技木皮",
+      "category": "木作饰面",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "2440×1220×18mm 耐磨三聚氰胺",
+      "scenes": "科技展厅、现代办公、酒店",
+      "pricePerSqm": 380,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#45484D",
+      "actualHex": "#45484E",
+      "thumb": "img/textures/mat-011.webp"
+    },
+    {
+      "id": "mat-012",
+      "name": "雾霾蓝染木吸音条板",
+      "category": "木作饰面",
+      "colorFamily": "蓝色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "2400×600×18mm B1级阻燃",
+      "scenes": "教育空间、开放办公区",
+      "pricePerSqm": 370,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#6E8296",
+      "actualHex": "#6E8194",
+      "thumb": "img/textures/mat-012.webp"
+    },
+    {
+      "id": "mat-013",
+      "name": "沙色竹木复合户外/半户外板",
+      "category": "木作饰面",
+      "colorFamily": "米色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "1850×140×18mm 防潮防腐",
+      "scenes": "餐饮外摆、酒店庭院",
+      "pricePerSqm": 330,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C9B99F",
+      "actualHex": "#C9B89E",
+      "thumb": "img/textures/mat-013.webp"
+    },
+    {
+      "id": "mat-014",
+      "name": "栗棕直纹黑胡桃定制柜门",
+      "category": "木作饰面",
+      "colorFamily": "棕色",
+      "usages": [
+        "家具五金"
+      ],
+      "spec": "2440×1220×18mm 隐形封边",
+      "scenes": "酒店客房、办公前台、展柜",
+      "pricePerSqm": 520,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#5D4434",
+      "actualHex": "#5D4433",
+      "thumb": "img/textures/mat-014.webp"
+    },
+    {
+      "id": "mat-015",
+      "name": "象牙白实木多层护墙板",
+      "category": "木作饰面",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "2800×400×15mm 快装企口",
+      "scenes": "医疗候诊、酒店走廊",
+      "pricePerSqm": 310,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F1EDE4",
+      "actualHex": "#EFECE2",
+      "thumb": "img/textures/mat-015.webp"
+    },
+    {
+      "id": "mat-016",
+      "name": "赤陶暖杉木餐饮墙板",
+      "category": "木作饰面",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "2400×180×15mm 防油易洁",
+      "scenes": "特色餐饮、主题零售",
+      "pricePerSqm": 340,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#A6634B",
+      "actualHex": "#A5634A",
+      "thumb": "img/textures/mat-016.webp"
+    },
+    {
+      "id": "mat-017",
+      "name": "意大利雪山白大理石大板",
+      "category": "石材岩板",
+      "colorFamily": "白色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "1200×2400×12mm 哑光柔抛",
+      "scenes": "酒店大堂、旗舰零售、展厅",
+      "pricePerSqm": 680,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F2F0EC",
+      "actualHex": "#F2F0EC",
+      "thumb": "img/textures/mat-017.webp"
+    },
+    {
+      "id": "mat-018",
+      "name": "罗马洞石砂岩米哑光岩板",
+      "category": "石材岩板",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面",
+        "地面"
+      ],
+      "spec": "1200×2400×9mm 莫氏硬度6级",
+      "scenes": "酒店、展厅、高端办公前台",
+      "pricePerSqm": 560,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D9CDB8",
+      "actualHex": "#D9CDB8",
+      "thumb": "img/textures/mat-018.webp"
+    },
+    {
+      "id": "mat-019",
+      "name": "法国莱姆石浅暖灰石材",
+      "category": "石材岩板",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "地面"
+      ],
+      "spec": "900×1800×18mm 荔枝/哑光面",
+      "scenes": "企业总部、精品店、展厅",
+      "pricePerSqm": 590,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C5C2BA",
+      "actualHex": "#C5C2BA",
+      "thumb": "img/textures/mat-019.webp"
+    },
+    {
+      "id": "mat-020",
+      "name": "曜石黑哑光奢石岩板",
+      "category": "石材岩板",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1200×2700×12mm 防指纹",
+      "scenes": "精品酒店、餐饮吧台、展台",
+      "pricePerSqm": 720,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#2D2F33",
+      "actualHex": "#2D2F33",
+      "thumb": "img/textures/mat-020.webp"
+    },
+    {
+      "id": "mat-021",
+      "name": "岩石灰通体石英石台面",
+      "category": "石材岩板",
+      "colorFamily": "灰色",
+      "usages": [
+        "家具五金"
+      ],
+      "spec": "3000×1400×20mm 抗菌无孔",
+      "scenes": "餐饮操作台、医疗接待台",
+      "pricePerSqm": 460,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8E9194",
+      "actualHex": "#8D9194",
+      "thumb": "img/textures/mat-021.webp"
+    },
+    {
+      "id": "mat-022",
+      "name": "象牙白医用无孔人造石",
+      "category": "石材岩板",
+      "colorFamily": "白色",
+      "usages": [
+        "家具五金",
+        "墙面"
+      ],
+      "spec": "2440×760×12mm 无缝拼接",
+      "scenes": "医疗诊所、实验室台面",
+      "pricePerSqm": 510,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F4F2ED",
+      "actualHex": "#F4F2EE",
+      "thumb": "img/textures/mat-022.webp"
+    },
+    {
+      "id": "mat-023",
+      "name": "雅典浅灰细纹大理石",
+      "category": "石材岩板",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "800×800×18mm 防滑R10",
+      "scenes": "办公电梯厅、酒店公区",
+      "pricePerSqm": 540,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B4B7BA",
+      "actualHex": "#B3B7BA",
+      "thumb": "img/textures/mat-023.webp"
+    },
+    {
+      "id": "mat-024",
+      "name": "森林绿奢石纹理岩板",
+      "category": "石材岩板",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1200×2400×12mm 丝绒面",
+      "scenes": "精品餐饮、酒店酒吧、零售",
+      "pricePerSqm": 760,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#465E51",
+      "actualHex": "#455E51",
+      "thumb": "img/textures/mat-024.webp"
+    },
+    {
+      "id": "mat-025",
+      "name": "暖沙黄砂岩外墙/大堂石",
+      "category": "石材岩板",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "600×1200×20mm 干挂级",
+      "scenes": "展厅、商业中庭、酒店",
+      "pricePerSqm": 490,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D2BC99",
+      "actualHex": "#D1BC98",
+      "thumb": "img/textures/mat-025.webp"
+    },
+    {
+      "id": "mat-026",
+      "name": "深空灰火山岩哑光地砖",
+      "category": "石材岩板",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "600×1200×15mm 防滑R11",
+      "scenes": "工业展厅、餐饮通道、零售",
+      "pricePerSqm": 430,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#4A4D52",
+      "actualHex": "#494D53",
+      "thumb": "img/textures/mat-026.webp"
+    },
+    {
+      "id": "mat-027",
+      "name": "雾蓝冰玉纹理复合岩板",
+      "category": "石材岩板",
+      "colorFamily": "蓝色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1200×2400×9mm 易洁防污",
+      "scenes": "医美诊所、科技展厅",
+      "pricePerSqm": 610,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#98AAB8",
+      "actualHex": "#98AAB8",
+      "thumb": "img/textures/mat-027.webp"
+    },
+    {
+      "id": "mat-028",
+      "name": "赤陶红洞石质感岩板",
+      "category": "石材岩板",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1200×2400×9mm 哑光肌理",
+      "scenes": "特色餐饮、买手零售店",
+      "pricePerSqm": 580,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#AD6E58",
+      "actualHex": "#AD6E58",
+      "thumb": "img/textures/mat-028.webp"
+    },
+    {
+      "id": "mat-029",
+      "name": "珍珠白微粒石英石前台板",
+      "category": "石材岩板",
+      "colorFamily": "白色",
+      "usages": [
+        "家具五金"
+      ],
+      "spec": "3000×1400×20mm 耐磨耐酸",
+      "scenes": "办公前台、教育接待、诊所",
+      "pricePerSqm": 450,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EFECE7",
+      "actualHex": "#F0ECE7",
+      "thumb": "img/textures/mat-029.webp"
+    },
+    {
+      "id": "mat-030",
+      "name": "咖啡棕古堡灰大理石",
+      "category": "石材岩板",
+      "colorFamily": "棕色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "900×900×18mm 柔光面",
+      "scenes": "高端酒店、会所、行政层",
+      "pricePerSqm": 620,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#786A60",
+      "actualHex": "#786A60",
+      "thumb": "img/textures/mat-030.webp"
+    },
+    {
+      "id": "mat-031",
+      "name": "云朵白无缝微水泥地坪",
+      "category": "微水泥混凝土",
+      "colorFamily": "白色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "3mm 体系 聚氨酯双组份罩面",
+      "scenes": "极简零售、画廊展厅、办公",
+      "pricePerSqm": 360,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#ECEAE5",
+      "actualHex": "#ECEAE6",
+      "thumb": "img/textures/mat-031.webp"
+    },
+    {
+      "id": "mat-032",
+      "name": "经典浅灰清水混凝土墙板",
+      "category": "微水泥混凝土",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "1200×2400×12mm GRC预制板",
+      "scenes": "科技办公、展厅、工业风餐饮",
+      "pricePerSqm": 320,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B8B9B6",
+      "actualHex": "#B8B9B6",
+      "thumb": "img/textures/mat-032.webp"
+    },
+    {
+      "id": "mat-033",
+      "name": "砂岩米侘寂风微水泥",
+      "category": "微水泥混凝土",
+      "colorFamily": "米色",
+      "usages": [
+        "地面",
+        "墙面",
+        "天花"
+      ],
+      "spec": "3mm 体系 防滑耐磨商用级",
+      "scenes": "精品酒店、餐饮、买手店",
+      "pricePerSqm": 380,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D6CBB9",
+      "actualHex": "#D6CBB8",
+      "thumb": "img/textures/mat-033.webp"
+    },
+    {
+      "id": "mat-034",
+      "name": "工业中灰无缝自流平水泥",
+      "category": "微水泥混凝土",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "5mm 高强商用自流平+固化剂",
+      "scenes": "创意办公、展厅、零售",
+      "pricePerSqm": 240,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8E9092",
+      "actualHex": "#8E9092",
+      "thumb": "img/textures/mat-034.webp"
+    },
+    {
+      "id": "mat-035",
+      "name": "深空灰重度耐磨微水泥",
+      "category": "微水泥混凝土",
+      "colorFamily": "深色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "3.5mm 商用高流量配方",
+      "scenes": "潮流零售、展厅、酒吧餐饮",
+      "pricePerSqm": 390,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#484B4F",
+      "actualHex": "#474B4F",
+      "thumb": "img/textures/mat-035.webp"
+    },
+    {
+      "id": "mat-036",
+      "name": "鼠尾草绿矿物微水泥",
+      "category": "微水泥混凝土",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "2.5mm 无机矿物基",
+      "scenes": "轻食餐厅、创意工作室",
+      "pricePerSqm": 370,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8D9B82",
+      "actualHex": "#8E9B82",
+      "thumb": "img/textures/mat-036.webp"
+    },
+    {
+      "id": "mat-037",
+      "name": "陶土红艺术水泥肌理墙",
+      "category": "微水泥混凝土",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "2.5mm 手工批刮肌理",
+      "scenes": "特色餐饮、主题展厅",
+      "pricePerSqm": 390,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B06D57",
+      "actualHex": "#B06D57",
+      "thumb": "img/textures/mat-037.webp"
+    },
+    {
+      "id": "mat-038",
+      "name": "静谧雾蓝微水泥墙面",
+      "category": "微水泥混凝土",
+      "colorFamily": "蓝色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "2.5mm 防潮抗裂",
+      "scenes": "教育空间、创意办公",
+      "pricePerSqm": 360,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8B9EAD",
+      "actualHex": "#8B9EAC",
+      "thumb": "img/textures/mat-038.webp"
+    },
+    {
+      "id": "mat-039",
+      "name": "暖灰稻草泥质感灰泥",
+      "category": "微水泥混凝土",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "3mm 天然矿物无机灰泥",
+      "scenes": "茶饮餐饮、设计酒店",
+      "pricePerSqm": 330,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C8BEAE",
+      "actualHex": "#C8BEAE",
+      "thumb": "img/textures/mat-039.webp"
+    },
+    {
+      "id": "mat-040",
+      "name": "炭黑清水混凝土预制挂板",
+      "category": "微水泥混凝土",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "1200×600×15mm A级防火",
+      "scenes": "品牌展厅、现代办公大堂",
+      "pricePerSqm": 410,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#383A3E",
+      "actualHex": "#383A3E",
+      "thumb": "img/textures/mat-040.webp"
+    },
+    {
+      "id": "mat-041",
+      "name": "象牙白防尘固化地坪",
+      "category": "微水泥混凝土",
+      "colorFamily": "白色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "4mm 商业轻工业固化",
+      "scenes": "研发工作室、极简展厅",
+      "pricePerSqm": 220,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EAE8E3",
+      "actualHex": "#EAE8E4",
+      "thumb": "img/textures/mat-041.webp"
+    },
+    {
+      "id": "mat-042",
+      "name": "橄榄灰工业清水顶面漆",
+      "category": "微水泥混凝土",
+      "colorFamily": "灰色",
+      "usages": [
+        "天花"
+      ],
+      "spec": "裸顶喷涂 含防火底漆",
+      "scenes": "开放办公、LOFT商业空间",
+      "pricePerSqm": 120,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#7A7D77",
+      "actualHex": "#7A7D78",
+      "thumb": "img/textures/mat-042.webp"
+    },
+    {
+      "id": "mat-043",
+      "name": "阳极氧化银拉丝铝单板",
+      "category": "金属铝板",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "天花",
+        "家具五金"
+      ],
+      "spec": "2.5mm 阳极氧化 抗菌防指纹",
+      "scenes": "科技办公、旗舰零售、展厅",
+      "pricePerSqm": 420,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C6C9CC",
+      "actualHex": "#C6C9CD",
+      "thumb": "img/textures/mat-043.webp"
+    },
+    {
+      "id": "mat-044",
+      "name": "香槟金细拉丝铝蜂窝板",
+      "category": "金属铝板",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面",
+        "天花",
+        "家具五金"
+      ],
+      "spec": "15mm 铝蜂窝芯 超平整",
+      "scenes": "酒店大堂、精品零售、前台",
+      "pricePerSqm": 520,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#CBB89D",
+      "actualHex": "#CBB89D",
+      "thumb": "img/textures/mat-044.webp"
+    },
+    {
+      "id": "mat-045",
+      "name": "深空灰氟碳烤漆铝方通",
+      "category": "金属铝板",
+      "colorFamily": "深色",
+      "usages": [
+        "天花",
+        "隔断"
+      ],
+      "spec": "50×100×1.2mm 间距100mm",
+      "scenes": "开放办公、商业走廊、展厅",
+      "pricePerSqm": 260,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#43464B",
+      "actualHex": "#42464A",
+      "thumb": "img/textures/mat-045.webp"
+    },
+    {
+      "id": "mat-046",
+      "name": "雪白穿孔吸音铝扣板",
+      "category": "金属铝板",
+      "colorFamily": "白色",
+      "usages": [
+        "天花"
+      ],
+      "spec": "600×600×0.9mm 背贴吸音纸",
+      "scenes": "办公、医疗、教育、洁净走廊",
+      "pricePerSqm": 190,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F2F3F4",
+      "actualHex": "#F1F3F4",
+      "thumb": "img/textures/mat-046.webp"
+    },
+    {
+      "id": "mat-047",
+      "name": "哑光拉丝古铜不锈钢板",
+      "category": "金属铝板",
+      "colorFamily": "棕色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1.2mm 304不锈钢 PVD镀膜",
+      "scenes": "精品酒店、高端餐饮、门套",
+      "pricePerSqm": 580,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#7C624C",
+      "actualHex": "#7C624C",
+      "thumb": "img/textures/mat-047.webp"
+    },
+    {
+      "id": "mat-048",
+      "name": "曜石黑防指纹不锈钢饰面",
+      "category": "金属铝板",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面",
+        "隔断",
+        "家具五金"
+      ],
+      "spec": "1.2mm 304拉丝黑钛",
+      "scenes": "展厅、零售橱窗、电梯门套",
+      "pricePerSqm": 540,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#2F3136",
+      "actualHex": "#2F3136",
+      "thumb": "img/textures/mat-048.webp"
+    },
+    {
+      "id": "mat-049",
+      "name": "医疗级304抗菌不锈钢板",
+      "category": "金属铝板",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1.5mm 洁净室无缝折弯",
+      "scenes": "洁净室、实验室、医疗空间",
+      "pricePerSqm": 490,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D2D5D8",
+      "actualHex": "#D2D5D9",
+      "thumb": "img/textures/mat-049.webp"
+    },
+    {
+      "id": "mat-050",
+      "name": "钛灰微孔吸音铝天花板",
+      "category": "金属铝板",
+      "colorFamily": "灰色",
+      "usages": [
+        "天花"
+      ],
+      "spec": "600×1200×1.0mm NRC 0.75",
+      "scenes": "会议室、展厅、大型办公",
+      "pricePerSqm": 240,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#92969B",
+      "actualHex": "#909499",
+      "thumb": "img/textures/mat-050.webp"
+    },
+    {
+      "id": "mat-051",
+      "name": "暖银白烤漆金属隔断框",
+      "category": "金属铝板",
+      "colorFamily": "白色",
+      "usages": [
+        "隔断",
+        "天花"
+      ],
+      "spec": "1.8mm 断桥铝型材 静电喷涂",
+      "scenes": "现代办公、诊所、教育",
+      "pricePerSqm": 310,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E6E8EA",
+      "actualHex": "#E6E8EA",
+      "thumb": "img/textures/mat-051.webp"
+    },
+    {
+      "id": "mat-052",
+      "name": "拉丝玫瑰铜金属展示架板",
+      "category": "金属铝板",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "家具五金",
+        "墙面"
+      ],
+      "spec": "1.2mm PVD 哑光抗刮",
+      "scenes": "高端零售、餐饮吧台",
+      "pricePerSqm": 560,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B07B68",
+      "actualHex": "#B17B68",
+      "thumb": "img/textures/mat-052.webp"
+    },
+    {
+      "id": "mat-053",
+      "name": "军绿烤漆工业风金属挂板",
+      "category": "金属铝板",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "1.5mm 冲孔洞洞板系统",
+      "scenes": "潮流零售、创意工位、展厅",
+      "pricePerSqm": 330,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#5E6E5C",
+      "actualHex": "#5C6D5A",
+      "thumb": "img/textures/mat-053.webp"
+    },
+    {
+      "id": "mat-054",
+      "name": "深海蓝阳极氧化铝装饰板",
+      "category": "金属铝板",
+      "colorFamily": "蓝色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "2.0mm 室外/室内通用",
+      "scenes": "科技企业展厅、创意办公",
+      "pricePerSqm": 440,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#455B73",
+      "actualHex": "#455B73",
+      "thumb": "img/textures/mat-054.webp"
+    },
+    {
+      "id": "mat-055",
+      "name": "雪白洁净室彩钢夹芯墙板",
+      "category": "金属铝板",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "50mm 岩棉/玻镁芯 防静电",
+      "scenes": "ISO洁净室、工业实验室",
+      "pricePerSqm": 280,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F3F5F6",
+      "actualHex": "#F3F5F7",
+      "thumb": "img/textures/mat-055.webp"
+    },
+    {
+      "id": "mat-056",
+      "name": "枪灰拉丝五金门控套件色",
+      "category": "金属铝板",
+      "colorFamily": "深色",
+      "usages": [
+        "家具五金",
+        "隔断"
+      ],
+      "spec": "304精铸 商业高频20万次",
+      "scenes": "全类型商业门控与定制五金",
+      "pricePerSqm": 290,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#52565C",
+      "actualHex": "#52565C",
+      "thumb": "img/textures/mat-056.webp"
+    },
+    {
+      "id": "mat-057",
+      "name": "燕麦米声学亚麻布艺软包",
+      "category": "声学织物",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "25mm 高密玻纤吸音芯 B1阻燃",
+      "scenes": "办公会议室、酒店客房、教育",
+      "pricePerSqm": 290,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D8CFC2",
+      "actualHex": "#D8CFC2",
+      "thumb": "img/textures/mat-057.webp"
+    },
+    {
+      "id": "mat-058",
+      "name": "浅鸽灰聚酯纤维吸音板",
+      "category": "声学织物",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "1200×2400×12mm NRC 0.85",
+      "scenes": "开放办公、电话亭、教室",
+      "pricePerSqm": 180,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B8BCBF",
+      "actualHex": "#B8BCBF",
+      "thumb": "img/textures/mat-058.webp"
+    },
+    {
+      "id": "mat-059",
+      "name": "鼠尾草绿羊毛毡吸音墙板",
+      "category": "声学织物",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "隔断"
+      ],
+      "spec": "1200×2400×15mm 环保无甲醛",
+      "scenes": "创意办公、诊所、早教空间",
+      "pricePerSqm": 260,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#899A7D",
+      "actualHex": "#8A9A7E",
+      "thumb": "img/textures/mat-059.webp"
+    },
+    {
+      "id": "mat-060",
+      "name": "雾霾蓝声学织物吊顶挡板",
+      "category": "声学织物",
+      "colorFamily": "蓝色",
+      "usages": [
+        "天花",
+        "墙面"
+      ],
+      "spec": "1200×300×24mm 悬挂声学体",
+      "scenes": "大型开放办公、礼堂教室",
+      "pricePerSqm": 240,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#6E859C",
+      "actualHex": "#6D849B",
+      "thumb": "img/textures/mat-060.webp"
+    },
+    {
+      "id": "mat-061",
+      "name": "雪白防污吸音玻纤天花板",
+      "category": "声学织物",
+      "colorFamily": "白色",
+      "usages": [
+        "天花"
+      ],
+      "spec": "600×1200×20mm 高反光率85%",
+      "scenes": "办公、医疗、国际学校",
+      "pricePerSqm": 210,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F2F2EF",
+      "actualHex": "#F2F2F0",
+      "thumb": "img/textures/mat-061.webp"
+    },
+    {
+      "id": "mat-062",
+      "name": "深空灰影院级强吸音软包",
+      "category": "声学织物",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "50mm 复合声学结构",
+      "scenes": "多功能报告厅、视听展厅",
+      "pricePerSqm": 340,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#44474D",
+      "actualHex": "#44474D",
+      "thumb": "img/textures/mat-062.webp"
+    },
+    {
+      "id": "mat-063",
+      "name": "赤陶暖橘防污卡座布艺",
+      "category": "声学织物",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "家具五金",
+        "墙面"
+      ],
+      "spec": "商用耐磨10万转 三防处理",
+      "scenes": "餐厅卡座、酒店休息区",
+      "pricePerSqm": 270,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B86E56",
+      "actualHex": "#B86E57",
+      "thumb": "img/textures/mat-063.webp"
+    },
+    {
+      "id": "mat-064",
+      "name": "可可棕商务会议室吸音布",
+      "category": "声学织物",
+      "colorFamily": "棕色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "25mm 阻燃B1 防静电",
+      "scenes": "高管会议室、精品酒店",
+      "pricePerSqm": 300,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#786355",
+      "actualHex": "#786356",
+      "thumb": "img/textures/mat-064.webp"
+    },
+    {
+      "id": "mat-065",
+      "name": "奶白羊绒感医疗候诊软包",
+      "category": "声学织物",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "抗菌防霉 可擦洗纳米涂层",
+      "scenes": "私立诊所、月子/康养空间",
+      "pricePerSqm": 310,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EEEAE2",
+      "actualHex": "#EDEAE2",
+      "thumb": "img/textures/mat-065.webp"
+    },
+    {
+      "id": "mat-066",
+      "name": "墨绿丝绒质感餐饮吸音板",
+      "category": "声学织物",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "25mm B1阻燃 防油污",
+      "scenes": "精品西餐厅、设计酒店",
+      "pricePerSqm": 330,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#445D4E",
+      "actualHex": "#445D4E",
+      "thumb": "img/textures/mat-066.webp"
+    },
+    {
+      "id": "mat-067",
+      "name": "藏青商务工位声学屏风布",
+      "category": "声学织物",
+      "colorFamily": "蓝色",
+      "usages": [
+        "隔断",
+        "家具五金"
+      ],
+      "spec": "18mm 桌面/落地声学隔断",
+      "scenes": "开放式办公工位、呼叫中心",
+      "pricePerSqm": 220,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#3D4F66",
+      "actualHex": "#3C4F67",
+      "thumb": "img/textures/mat-067.webp"
+    },
+    {
+      "id": "mat-068",
+      "name": "浅暖灰细麻酒店背景硬包",
+      "category": "声学织物",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "18mm 密度板基+金属嵌条",
+      "scenes": "精品酒店、企业接待区",
+      "pricePerSqm": 280,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C6C2BC",
+      "actualHex": "#C6C2BD",
+      "thumb": "img/textures/mat-068.webp"
+    },
+    {
+      "id": "mat-069",
+      "name": "雪白细骨料哑光水磨石",
+      "category": "水磨石瓷砖",
+      "colorFamily": "白色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "800×800×18mm 无机预制水磨石",
+      "scenes": "旗舰零售、展厅、办公公区",
+      "pricePerSqm": 380,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F1EFEA",
+      "actualHex": "#F0EEEA",
+      "thumb": "img/textures/mat-069.webp"
+    },
+    {
+      "id": "mat-070",
+      "name": "米色石砖哑光防滑通体砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "米色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "600×1200×10mm 防滑R10",
+      "scenes": "餐饮、零售、酒店公区",
+      "pricePerSqm": 210,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D9CEBC",
+      "actualHex": "#D8CEBB",
+      "thumb": "img/textures/mat-070.webp"
+    },
+    {
+      "id": "mat-071",
+      "name": "浅灰微颗粒商业水磨石",
+      "category": "水磨石瓷砖",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "600×600×18mm 高耐磨商业级",
+      "scenes": "开放办公、展厅、教育",
+      "pricePerSqm": 340,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#BDBFC0",
+      "actualHex": "#BDBFC0",
+      "thumb": "img/textures/mat-071.webp"
+    },
+    {
+      "id": "mat-072",
+      "name": "深空灰重度耐磨水磨石",
+      "category": "水磨石瓷砖",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "800×800×20mm 防油污密封",
+      "scenes": "餐饮大堂、工业风展厅",
+      "pricePerSqm": 390,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#4B4E53",
+      "actualHex": "#4A4E54",
+      "thumb": "img/textures/mat-072.webp"
+    },
+    {
+      "id": "mat-073",
+      "name": "鼠尾草绿彩粒艺术水磨石",
+      "category": "水磨石瓷砖",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面",
+        "家具五金"
+      ],
+      "spec": "600×1200×15mm 定制台面/吧台",
+      "scenes": "轻食咖啡馆、买手店",
+      "pricePerSqm": 440,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8B9C80",
+      "actualHex": "#8B9C80",
+      "thumb": "img/textures/mat-073.webp"
+    },
+    {
+      "id": "mat-074",
+      "name": "暖砂岩防滑餐厅后厨地砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "米色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "300×300×12mm 超防滑R12",
+      "scenes": "餐饮后厨、卫浴湿区",
+      "pricePerSqm": 160,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C8B8A0",
+      "actualHex": "#C8B79F",
+      "thumb": "img/textures/mat-074.webp"
+    },
+    {
+      "id": "mat-075",
+      "name": "象牙白抗菌无缝釉面墙砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "600×1200×9mm 抗菌釉面",
+      "scenes": "医疗诊所、高端卫生间",
+      "pricePerSqm": 195,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F4F3EE",
+      "actualHex": "#F4F2EE",
+      "thumb": "img/textures/mat-075.webp"
+    },
+    {
+      "id": "mat-076",
+      "name": "雾蓝细粒商业水磨石板",
+      "category": "水磨石瓷砖",
+      "colorFamily": "蓝色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "600×600×18mm 哑光密封",
+      "scenes": "教育机构、创意商业",
+      "pricePerSqm": 370,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8EA1B0",
+      "actualHex": "#8EA0AF",
+      "thumb": "img/textures/mat-076.webp"
+    },
+    {
+      "id": "mat-077",
+      "name": "赤陶红手工质感哑光砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "墙面",
+        "地面"
+      ],
+      "spec": "200×200×10mm 商业防滑",
+      "scenes": "特色餐饮、主题零售",
+      "pricePerSqm": 230,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#AC6851",
+      "actualHex": "#AC6751",
+      "thumb": "img/textures/mat-077.webp"
+    },
+    {
+      "id": "mat-078",
+      "name": "烟灰工业大板通体瓷砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "900×1800×10mm 莫氏7级",
+      "scenes": "大型展厅、办公大堂",
+      "pricePerSqm": 260,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#7B7E82",
+      "actualHex": "#7A7E81",
+      "thumb": "img/textures/mat-078.webp"
+    },
+    {
+      "id": "mat-079",
+      "name": "栗棕木纹防滑瓷砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "棕色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "200×1200×10mm 瓷质防潮",
+      "scenes": "高频餐饮区、酒店走廊",
+      "pricePerSqm": 215,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#7C604B",
+      "actualHex": "#7C5F4B",
+      "thumb": "img/textures/mat-079.webp"
+    },
+    {
+      "id": "mat-080",
+      "name": "夜空黑哑光防滑商业砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "深色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "600×1200×10mm 抗污耐划",
+      "scenes": "展厅暗区、酒吧餐饮",
+      "pricePerSqm": 250,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#32353A",
+      "actualHex": "#32353B",
+      "thumb": "img/textures/mat-080.webp"
+    },
+    {
+      "id": "mat-081",
+      "name": "奶油米微水泥质感柔光砖",
+      "category": "水磨石瓷砖",
+      "colorFamily": "米色",
+      "usages": [
+        "地面",
+        "墙面"
+      ],
+      "spec": "750×1500×9mm 极细密缝",
+      "scenes": "医美诊所、精品零售",
+      "pricePerSqm": 235,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E2D9C9",
+      "actualHex": "#E1D9C8",
+      "thumb": "img/textures/mat-081.webp"
+    },
+    {
+      "id": "mat-082",
+      "name": "橄榄绿小方砖吧台饰面",
+      "category": "水磨石瓷砖",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "150×150×8mm 窑变哑光",
+      "scenes": "精品咖啡餐饮、商业水吧",
+      "pricePerSqm": 220,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#67785E",
+      "actualHex": "#66785E",
+      "thumb": "img/textures/mat-082.webp"
+    },
+    {
+      "id": "mat-083",
+      "name": "浅银灰线性圈绒方块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7mm 尼龙6.6 阻燃B1",
+      "scenes": "开放式办公、会议室",
+      "pricePerSqm": 145,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B8BCC0",
+      "actualHex": "#B8BCBF",
+      "thumb": "img/textures/mat-083.webp"
+    },
+    {
+      "id": "mat-084",
+      "name": "深空灰重型静音方块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×8mm 吸音背衬",
+      "scenes": "大型办公、影院/报告厅",
+      "pricePerSqm": 165,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#45494F",
+      "actualHex": "#45494F",
+      "thumb": "img/textures/mat-084.webp"
+    },
+    {
+      "id": "mat-085",
+      "name": "燕麦米编织纹商用方块毯",
+      "category": "商用方块地毯",
+      "colorFamily": "米色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "250×1000×7.5mm 人字拼铺",
+      "scenes": "行政办公、精品酒店走廊",
+      "pricePerSqm": 175,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#CFC6B8",
+      "actualHex": "#CFC6B8",
+      "thumb": "img/textures/mat-085.webp"
+    },
+    {
+      "id": "mat-086",
+      "name": "雾霾蓝科技感条纹方块毯",
+      "category": "商用方块地毯",
+      "colorFamily": "蓝色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7mm 防静电尼龙",
+      "scenes": "科技企业办公、研发中心",
+      "pricePerSqm": 155,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#637991",
+      "actualHex": "#637992",
+      "thumb": "img/textures/mat-086.webp"
+    },
+    {
+      "id": "mat-087",
+      "name": "鼠尾草绿自然肌理方块毯",
+      "category": "商用方块地毯",
+      "colorFamily": "绿色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7.5mm 环保再生纱",
+      "scenes": "创意办公、国际教育空间",
+      "pricePerSqm": 168,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#829478",
+      "actualHex": "#829477",
+      "thumb": "img/textures/mat-087.webp"
+    },
+    {
+      "id": "mat-088",
+      "name": "藏青深海高流量方块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "蓝色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×8mm 抗污耐踩踏",
+      "scenes": "培训教室、大型会议中心",
+      "pricePerSqm": 158,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#36465C",
+      "actualHex": "#36465C",
+      "thumb": "img/textures/mat-088.webp"
+    },
+    {
+      "id": "mat-089",
+      "name": "暖灰褐酒店客房满铺地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "棕色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "4000mm宽幅 10mm 威尔顿工艺",
+      "scenes": "精品酒店客房与走廊",
+      "pricePerSqm": 240,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8A7B70",
+      "actualHex": "#897B70",
+      "thumb": "img/textures/mat-089.webp"
+    },
+    {
+      "id": "mat-090",
+      "name": "石膏白浅灰极简拼块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "白色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7mm 易换防污涂层",
+      "scenes": "高管接待室、品牌展厅VIP区",
+      "pricePerSqm": 185,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E4E2DC",
+      "actualHex": "#E4E2DC",
+      "thumb": "img/textures/mat-090.webp"
+    },
+    {
+      "id": "mat-091",
+      "name": "炭黑极简高密尼龙方块毯",
+      "category": "商用方块地毯",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×8mm 重载办公椅脚级",
+      "scenes": "科技总部、暗调展厅",
+      "pricePerSqm": 172,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#33363B",
+      "actualHex": "#33363C",
+      "thumb": "img/textures/mat-091.webp"
+    },
+    {
+      "id": "mat-092",
+      "name": "赤陶棕复古商务休闲地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "地面"
+      ],
+      "spec": "250×1000×7.5mm 拼色模块",
+      "scenes": "联合办公休息区、商业书店",
+      "pricePerSqm": 178,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#9E634E",
+      "actualHex": "#9E634E",
+      "thumb": "img/textures/mat-092.webp"
+    },
+    {
+      "id": "mat-093",
+      "name": "森林绿生态办公拼块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "绿色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7.5mm 低VOC认证",
+      "scenes": "ESG绿色办公、洽谈区",
+      "pricePerSqm": 170,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#4C6353",
+      "actualHex": "#4C6352",
+      "thumb": "img/textures/mat-093.webp"
+    },
+    {
+      "id": "mat-094",
+      "name": "中灰棋盘格耐磨方块地毯",
+      "category": "商用方块地毯",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "500×500×7mm 经济高耐用",
+      "scenes": "标准办公区、培训教室",
+      "pricePerSqm": 132,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#85898E",
+      "actualHex": "#85898E",
+      "thumb": "img/textures/mat-094.webp"
+    },
+    {
+      "id": "mat-095",
+      "name": "超白12mm双层钢化隔断玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "白色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "12+12mm 隔音42dB 隐框系统",
+      "scenes": "现代办公、会议室、诊所",
+      "pricePerSqm": 620,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EAF0F2",
+      "actualHex": "#EBF1F3",
+      "thumb": "img/textures/mat-095.webp"
+    },
+    {
+      "id": "mat-096",
+      "name": "长虹压花超白艺术隔断玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "白色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10mm 钢化压花 透光不透影",
+      "scenes": "精品餐饮、酒店、创意办公",
+      "pricePerSqm": 540,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E4EAEB",
+      "actualHex": "#E2E9E9",
+      "thumb": "img/textures/mat-096.webp"
+    },
+    {
+      "id": "mat-097",
+      "name": "雾面磨砂隐私办公玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "白色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10mm 玉砂防指纹 易洁",
+      "scenes": "医疗诊室、独立办公室",
+      "pricePerSqm": 480,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E5E8EA",
+      "actualHex": "#E7E9EB",
+      "thumb": "img/textures/mat-097.webp"
+    },
+    {
+      "id": "mat-098",
+      "name": "深空灰镀膜隔音双玻隔断",
+      "category": "玻璃隔断",
+      "colorFamily": "深色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10+10mm 含内置百叶 45dB",
+      "scenes": "高管会议室、科技展厅",
+      "pricePerSqm": 690,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#565B62",
+      "actualHex": "#575D64",
+      "thumb": "img/textures/mat-098.webp"
+    },
+    {
+      "id": "mat-099",
+      "name": "茶棕长虹玻璃金属框隔断",
+      "category": "玻璃隔断",
+      "colorFamily": "棕色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10mm 欧洲茶玻+极窄铝框",
+      "scenes": "精品餐厅、设计酒店",
+      "pricePerSqm": 580,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#9A826E",
+      "actualHex": "#9B846F",
+      "thumb": "img/textures/mat-099.webp"
+    },
+    {
+      "id": "mat-100",
+      "name": "智能雾化电控调光玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "蓝色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "12mm 夹胶通电透明/断电雾化",
+      "scenes": "董事长室、高端诊室、展厅",
+      "pricePerSqm": 1280,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C5D5E0",
+      "actualHex": "#C8D7E1",
+      "thumb": "img/textures/mat-100.webp"
+    },
+    {
+      "id": "mat-101",
+      "name": "洁净室齐平双层观察窗玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "白色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "5+5mm 中空防起雾 无积尘",
+      "scenes": "ISO洁净室、医药/电子车间",
+      "pricePerSqm": 560,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#E2ECEF",
+      "actualHex": "#E4EDF0",
+      "thumb": "img/textures/mat-101.webp"
+    },
+    {
+      "id": "mat-102",
+      "name": "浅灰钢化烤漆写字玻璃墙",
+      "category": "玻璃隔断",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "隔断"
+      ],
+      "spec": "8mm 磁吸可擦写 无影安装",
+      "scenes": "会议室、教育教室、研发区",
+      "pricePerSqm": 420,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C4C9CE",
+      "actualHex": "#C7CBD1",
+      "thumb": "img/textures/mat-102.webp"
+    },
+    {
+      "id": "mat-103",
+      "name": "雪白磁吸烤漆白板玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "隔断"
+      ],
+      "spec": "8mm 超白烤漆 防眩光",
+      "scenes": "办公讨论区、国际教室",
+      "pricePerSqm": 390,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F3F4F5",
+      "actualHex": "#F3F5F7",
+      "thumb": "img/textures/mat-103.webp"
+    },
+    {
+      "id": "mat-104",
+      "name": "橄榄绿复古压花夹丝玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "绿色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10mm 夹金属丝 安全装饰",
+      "scenes": "精品餐饮、买手零售店",
+      "pricePerSqm": 610,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8B9C89",
+      "actualHex": "#8C9D8A",
+      "thumb": "img/textures/mat-104.webp"
+    },
+    {
+      "id": "mat-105",
+      "name": "冰蓝防辐射/高透展示玻璃",
+      "category": "玻璃隔断",
+      "colorFamily": "蓝色",
+      "usages": [
+        "隔断",
+        "家具五金"
+      ],
+      "spec": "12mm 低反射AR博物馆级",
+      "scenes": "品牌展厅、珠宝零售展柜",
+      "pricePerSqm": 890,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B8CDD9",
+      "actualHex": "#B9CEDA",
+      "thumb": "img/textures/mat-105.webp"
+    },
+    {
+      "id": "mat-106",
+      "name": "烟熏黑钢化玻璃移门系统",
+      "category": "玻璃隔断",
+      "colorFamily": "深色",
+      "usages": [
+        "隔断"
+      ],
+      "spec": "10mm 静音阻尼吊轨",
+      "scenes": "酒店公区、展厅VIP室",
+      "pricePerSqm": 640,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#42464D",
+      "actualHex": "#45484F",
+      "thumb": "img/textures/mat-106.webp"
+    },
+    {
+      "id": "mat-107",
+      "name": "雪白无机抗菌商业乳胶漆",
+      "category": "涂料墙漆",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "A1级防火 零VOC 抗菌率99%",
+      "scenes": "办公、教育、医疗、全场景",
+      "pricePerSqm": 68,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F4F3EF",
+      "actualHex": "#F5F3EF",
+      "thumb": "img/textures/mat-107.webp"
+    },
+    {
+      "id": "mat-108",
+      "name": "暖象牙白蛋壳光耐擦洗漆",
+      "category": "涂料墙漆",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "耐擦洗20000次 防污抗划",
+      "scenes": "酒店走廊、诊所、零售",
+      "pricePerSqm": 88,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#F0ECE2",
+      "actualHex": "#F0EDE2",
+      "thumb": "img/textures/mat-108.webp"
+    },
+    {
+      "id": "mat-109",
+      "name": "砂岩米微粒质感艺术肌理漆",
+      "category": "涂料墙漆",
+      "colorFamily": "米色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "1.5mm 石英微粒 哑光自然",
+      "scenes": "餐饮、展厅、精品零售",
+      "pricePerSqm": 165,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D9CDB9",
+      "actualHex": "#DACDB8",
+      "thumb": "img/textures/mat-109.webp"
+    },
+    {
+      "id": "mat-110",
+      "name": "鼠尾草绿哑光低VOC墙漆",
+      "category": "涂料墙漆",
+      "colorFamily": "绿色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "法国A+环保 柔和护眼",
+      "scenes": "教育空间、创意办公、诊所",
+      "pricePerSqm": 92,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#8A9A7B",
+      "actualHex": "#8A9A7B",
+      "thumb": "img/textures/mat-110.webp"
+    },
+    {
+      "id": "mat-111",
+      "name": "浅云灰极简商业无光墙漆",
+      "category": "涂料墙漆",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "漫反射防眩光 易修补",
+      "scenes": "办公公区、品牌展厅",
+      "pricePerSqm": 75,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D2D4D6",
+      "actualHex": "#D2D4D6",
+      "thumb": "img/textures/mat-111.webp"
+    },
+    {
+      "id": "mat-112",
+      "name": "深空灰影院/展厅消光黑漆",
+      "category": "涂料墙漆",
+      "colorFamily": "深色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "超低光泽<3° 吸光不反光",
+      "scenes": "多媒体展厅、裸顶办公天花",
+      "pricePerSqm": 95,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#3B3E44",
+      "actualHex": "#3B3E44",
+      "thumb": "img/textures/mat-112.webp"
+    },
+    {
+      "id": "mat-113",
+      "name": "静谧雾蓝医疗/教学护眼漆",
+      "category": "涂料墙漆",
+      "colorFamily": "蓝色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "银离子抗菌 可酒精擦拭",
+      "scenes": "医疗诊室、培训教室",
+      "pricePerSqm": 105,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#9BB0C1",
+      "actualHex": "#9CB0C1",
+      "thumb": "img/textures/mat-113.webp"
+    },
+    {
+      "id": "mat-114",
+      "name": "赤陶暖棕手工莱姆石艺术漆",
+      "category": "涂料墙漆",
+      "colorFamily": "暖红棕",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "天然石灰基 防霉透气",
+      "scenes": "主题餐饮、买手零售店",
+      "pricePerSqm": 185,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B4725B",
+      "actualHex": "#B4725B",
+      "thumb": "img/textures/mat-114.webp"
+    },
+    {
+      "id": "mat-115",
+      "name": "医疗洁净室环氧抗菌墙面漆",
+      "category": "涂料墙漆",
+      "colorFamily": "白色",
+      "usages": [
+        "墙面",
+        "天花"
+      ],
+      "spec": "无缝致密 耐双氧水消毒",
+      "scenes": "洁净室、手术/诊疗辅助区",
+      "pricePerSqm": 135,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EFF3F4",
+      "actualHex": "#EFF3F4",
+      "thumb": "img/textures/mat-115.webp"
+    },
+    {
+      "id": "mat-116",
+      "name": "暖灰绒面丝绸质感艺术漆",
+      "category": "涂料墙漆",
+      "colorFamily": "灰色",
+      "usages": [
+        "墙面"
+      ],
+      "spec": "细腻微光触感 耐污易洁",
+      "scenes": "酒店大堂、高管接待区",
+      "pricePerSqm": 175,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B5B1AA",
+      "actualHex": "#B5B1A9",
+      "thumb": "img/textures/mat-116.webp"
+    },
+    {
+      "id": "mat-117",
+      "name": "浅灰同质透心商用PVC卷材",
+      "category": "弹性地胶环氧",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.0mm T级耐磨 抗菌无缝焊",
+      "scenes": "医疗诊所、教育教室、办公",
+      "pricePerSqm": 155,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#C4C7CA",
+      "actualHex": "#C3C7CA",
+      "thumb": "img/textures/mat-117.webp"
+    },
+    {
+      "id": "mat-118",
+      "name": "奶白医用抗菌PVC弹性地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "白色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.0mm 耐碘伏/酒精 无缝热焊",
+      "scenes": "医院诊所、实验室、康养",
+      "pricePerSqm": 175,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EBEAE4",
+      "actualHex": "#EBEAE3",
+      "thumb": "img/textures/mat-118.webp"
+    },
+    {
+      "id": "mat-119",
+      "name": "鼠尾草绿教育静音PVC地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "绿色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "3.0mm 吸音19dB 防滑缓震",
+      "scenes": "国际教室、早教培训中心",
+      "pricePerSqm": 185,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#92A386",
+      "actualHex": "#93A387",
+      "thumb": "img/textures/mat-119.webp"
+    },
+    {
+      "id": "mat-120",
+      "name": "工业浅灰防静电环氧自流平",
+      "category": "弹性地胶环氧",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.0mm 表面电阻10^6-10^9Ω",
+      "scenes": "ISO洁净室、电子研发车间",
+      "pricePerSqm": 195,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#B9C0C4",
+      "actualHex": "#BAC0C5",
+      "thumb": "img/textures/mat-120.webp"
+    },
+    {
+      "id": "mat-121",
+      "name": "工业洁净蓝无溶剂环氧地坪",
+      "category": "弹性地胶环氧",
+      "colorFamily": "蓝色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.0mm 耐酸碱 无尘易洁",
+      "scenes": "洁净车间、实验室走廊",
+      "pricePerSqm": 188,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#7D9AB0",
+      "actualHex": "#7D9AB0",
+      "thumb": "img/textures/mat-121.webp"
+    },
+    {
+      "id": "mat-122",
+      "name": "砂岩米石纹商用LVT锁扣地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "米色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "5.0mm SPC石塑 防火B1 防水",
+      "scenes": "快装零售、连锁餐饮、办公",
+      "pricePerSqm": 168,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#D7CBB8",
+      "actualHex": "#D7CAB8",
+      "thumb": "img/textures/mat-122.webp"
+    },
+    {
+      "id": "mat-123",
+      "name": "原木橡纹静音商用LVT地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "原木色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "4.5mm 0.55mm耐磨层 静音垫",
+      "scenes": "连锁零售、办公、培训教室",
+      "pricePerSqm": 162,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#CEB99B",
+      "actualHex": "#CDB99B",
+      "thumb": "img/textures/mat-123.webp"
+    },
+    {
+      "id": "mat-124",
+      "name": "深空灰聚氨酯重载洁净地坪",
+      "category": "弹性地胶环氧",
+      "colorFamily": "深色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "3.0mm 耐高温冲击 防滑",
+      "scenes": "研发实验室、工业展厅",
+      "pricePerSqm": 245,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#4E5258",
+      "actualHex": "#4F5258",
+      "thumb": "img/textures/mat-124.webp"
+    },
+    {
+      "id": "mat-125",
+      "name": "雾蓝医用防滑同质透心地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "蓝色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.0mm R10防滑 抗菌防霉",
+      "scenes": "私立诊所、康复中心",
+      "pricePerSqm": 172,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#98AEBE",
+      "actualHex": "#98AEBE",
+      "thumb": "img/textures/mat-125.webp"
+    },
+    {
+      "id": "mat-126",
+      "name": "暖灰橡胶静音防滑商用地板",
+      "category": "弹性地胶环氧",
+      "colorFamily": "灰色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.5mm 天然橡胶 20dB降噪",
+      "scenes": "图书馆、教室、医疗通道",
+      "pricePerSqm": 230,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#9D9A95",
+      "actualHex": "#9E9A94",
+      "thumb": "img/textures/mat-126.webp"
+    },
+    {
+      "id": "mat-127",
+      "name": "象牙白无缝聚氨酯商业地坪",
+      "category": "弹性地胶环氧",
+      "colorFamily": "白色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "2.5mm 哑光耐黄变 脚感柔和",
+      "scenes": "高端诊所、艺术展厅、办公",
+      "pricePerSqm": 265,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#EEECE6",
+      "actualHex": "#EEEDE6",
+      "thumb": "img/textures/mat-127.webp"
+    },
+    {
+      "id": "mat-128",
+      "name": "胡桃木纹防水商用SPC地胶",
+      "category": "弹性地胶环氧",
+      "colorFamily": "棕色",
+      "usages": [
+        "地面"
+      ],
+      "spec": "5.0mm 商业高频免胶快装",
+      "scenes": "连锁餐饮、快闪零售店",
+      "pricePerSqm": 170,
+      "unit": "元/㎡（示例价格）",
+      "targetHex": "#745A46",
+      "actualHex": "#735944",
+      "thumb": "img/textures/mat-128.webp"
+    }
+  ]
+}
