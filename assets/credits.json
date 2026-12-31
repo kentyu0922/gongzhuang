@@ -1,0 +1,97 @@
+{
+  "license": "CC0 1.0 Universal (Public Domain)",
+  "source": "Poly Haven (https://polyhaven.com)",
+  "models": [
+    {
+      "key": "sofa",
+      "id": "sofa_03",
+      "name": "Sofa 03",
+      "authors": "Fran Calvente",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/sofa_03",
+      "file": "assets/models/sofa.glb",
+      "bytes": 114336
+    },
+    {
+      "key": "lounge_chair",
+      "id": "mid_century_lounge_chair",
+      "name": "Mid Century Lounge Chair",
+      "authors": "Kuutti Siitonen",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/mid_century_lounge_chair",
+      "file": "assets/models/lounge_chair.glb",
+      "bytes": 100320
+    },
+    {
+      "key": "dining_chair",
+      "id": "dining_chair_02",
+      "name": "Dining Chair 02",
+      "authors": "James Ray Cock",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/dining_chair_02",
+      "file": "assets/models/dining_chair.glb",
+      "bytes": 120788
+    },
+    {
+      "key": "wood_table",
+      "id": "WoodenTable_02",
+      "name": "Wooden Table 02",
+      "authors": "Fran Calvente",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/WoodenTable_02",
+      "file": "assets/models/wood_table.glb",
+      "bytes": 87872
+    },
+    {
+      "key": "coffee_table",
+      "id": "CoffeeTable_01",
+      "name": "Coffee Table 01",
+      "authors": "Fernando Quinn",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/CoffeeTable_01",
+      "file": "assets/models/coffee_table.glb",
+      "bytes": 230936
+    },
+    {
+      "key": "cabinet",
+      "id": "modern_wooden_cabinet",
+      "name": "Modern Wooden Cabinet",
+      "authors": "Patrik Pangerl",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/modern_wooden_cabinet",
+      "file": "assets/models/cabinet.glb",
+      "bytes": 134484
+    },
+    {
+      "key": "plant",
+      "id": "potted_plant_04",
+      "name": "Potted Plant 04",
+      "authors": "James Ray Cock",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/potted_plant_04",
+      "file": "assets/models/plant.glb",
+      "bytes": 154160
+    },
+    {
+      "key": "pendant_lamp",
+      "id": "hanging_industrial_lamp",
+      "name": "Hanging Industrial Lamp",
+      "authors": "Kuutti Siitonen",
+      "license": "CC0 1.0",
+      "url": "https://polyhaven.com/a/hanging_industrial_lamp",
+      "file": "assets/models/pendant_lamp.glb",
+      "bytes": 167056
+    }
+  ],
+  "hdri": {
+    "id": "brown_photostudio_02",
+    "name": "Brown Photostudio 02",
+    "authors": "Sergej Majboroda",
+    "license": "CC0 1.0",
+    "url": "https://polyhaven.com/a/brown_photostudio_02",
+    "file": "assets/hdri/interior_1k.hdr",
+    "bytes": 1648130
+  },
+  "totalModelBytes": 1109952,
+  "totalAssetBytes": 2758082
+}

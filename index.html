@@ -62,7 +62,7 @@
             <button type="button" class="btn btn-outline btn-sm" id="btnAutoTour">自动讲解</button>
             <button type="button" class="btn btn-outline btn-sm" id="btnOpenAB">方案 A/B 对比</button>
             <button type="button" class="btn btn-outline btn-sm" id="btnOpenSummary">方案摘要 / 分享</button>
-            <button type="button" class="btn btn-outline btn-sm" id="btnFullscreen">iPad 全屏演示</button>
+            <button type="button" class="btn btn-outline btn-sm" id="btnFullscreen">全屏演示</button>
           </div>
         </div>
 
@@ -75,8 +75,7 @@
 
             <!-- 左上角标签：效果示意 + 实时帧率 -->
             <div class="studio-hud-tl">
-              <span class="hud-pill">效果示意 · 点击地面/墙面/天花/隔断/家具即可换材</span>
-              <span class="hud-pill hud-fps" id="s3dFpsBadge">-- FPS</span>
+              <span class="hud-pill">效果示意 · 点选空间材质可实时更换</span>
             </div>
 
             <!-- 右上角：日景/夜景快速切换 -->
@@ -119,7 +118,15 @@
           </div>
 
           <!-- 右侧 iPad 触控友好控制台 -->
-          <aside class="studio-panel" aria-label="3D 演示控制台">
+          <aside class="studio-panel" id="studioPanel" aria-label="3D 演示控制台">
+            <button type="button" class="mobile-drawer-handle" id="mobileDrawerToggle" aria-expanded="false">
+              <span class="drawer-pill-bar" aria-hidden="true"></span>
+              <span class="drawer-handle-row">
+                <strong id="drawerToggleLabel">▲ 展开空间与材料控制</strong>
+                <span class="drawer-price" id="drawerPricePreview">示例价格</span>
+              </span>
+            </button>
+            <div class="studio-panel-body">
             <!-- 1. 实时示例造价 -->
             <div class="s3d-cost-card">
               <div class="s3d-plan-name" id="s3dPlanName">1350㎡ 三层商业综合楼（1F–3F）</div>
@@ -155,8 +162,8 @@
                 <button type="button" class="s3d-chip" data-floor-lvl="3">3F 会议茶水</button>
               </div>
               <div class="s3d-btn-row" style="margin-top:6px;">
-                <button type="button" class="s3d-chip" data-view-mode="full">完整外观</button>
-                <button type="button" class="s3d-chip active" data-view-mode="cutaway">剖切上层</button>
+                <button type="button" class="s3d-chip active" data-view-mode="full">完整外观</button>
+                <button type="button" class="s3d-chip" data-view-mode="cutaway">剖切上层</button>
                 <button type="button" class="s3d-chip" data-view-mode="xray">半透明上层</button>
                 <button type="button" class="s3d-chip" data-view-mode="explode">爆炸视图</button>
               </div>
@@ -167,8 +174,8 @@
               <div class="s3d-label">视角与第一人称漫游</div>
               <div class="s3d-btn-row">
                 <button type="button" class="s3d-chip" data-cam-preset="bird">鸟瞰</button>
-                <button type="button" class="s3d-chip active" data-cam-preset="iso">轴测剖面</button>
-                <button type="button" class="s3d-chip" data-cam-preset="entry">入口视角</button>
+                <button type="button" class="s3d-chip" data-cam-preset="iso">轴测剖面</button>
+                <button type="button" class="s3d-chip active" data-cam-preset="entry">入口视角</button>
                 <button type="button" class="s3d-chip" data-cam-preset="core">核心区</button>
                 <button type="button" class="s3d-chip" data-cam-preset="detail">材质特写</button>
                 <button type="button" class="s3d-chip s3d-chip-accent" id="btnWalkMode">🚶 第一人称漫游</button>
@@ -191,6 +198,7 @@
               <button type="button" class="s3d-chip" id="btnSaveA">存为方案 A</button>
               <button type="button" class="s3d-chip" id="btnSaveB">存为方案 B</button>
               <span class="muted small" id="abHint">支持 A/B 实时对比</span>
+            </div>
             </div>
           </aside>
         </div>
